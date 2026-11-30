@@ -174,6 +174,222 @@ body .admin-link{background:var(--sign);color:var(--sign-ink)}
 @keyframes livep{0%,100%{opacity:1}50%{opacity:.3}}
 @media (prefers-reduced-motion:reduce){.live i{animation:none}}
 .part .uzmap path.rg:hover{cursor:default}
+/* --- Infografik komponentlar --- */
+.ig-head{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap}
+.ig-head h1{margin:2px 0 0;font:700 28px/1.15 var(--f-display)}
+.ig-head p{margin:6px 0 0;color:var(--muted);max-width:70ch;font-size:14px}
+.ig-rbs{display:grid;gap:10px}
+.ig-rb{display:grid;grid-template-columns:30px minmax(0,1fr);gap:10px;align-items:center}
+.ig-num{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;color:#fff;font:800 13px var(--f-body)}
+.ig-rbm{min-width:0}
+.ig-rbl{display:block;font-size:13.5px;font-weight:600;margin-bottom:3px;line-height:1.3}
+.ig-rbl em{font-style:normal;font-weight:400;color:var(--muted);font-size:12px}
+.ig-arw{display:flex;align-items:center;gap:20px;height:26px}
+.ig-arb{position:relative;height:26px;border-radius:5px 0 0 5px;display:flex;align-items:center;padding-left:10px;min-width:58px;box-sizing:border-box}
+.ig-arb b{color:#fff;font:800 13px var(--f-body);white-space:nowrap}
+.ig-arb i{position:absolute;right:-13px;top:0;width:0;height:0;border-left:13px solid;border-top:13px solid transparent;border-bottom:13px solid transparent}
+.ig-arw em{font-style:normal;font-size:12.5px;color:var(--muted)}
+.ig-pills{display:flex !important;flex-direction:row;flex-wrap:wrap;gap:5px}
+.ig-pills span{display:inline-block}
+.ig-quads{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+@media (max-width:560px){.ig-quads{grid-template-columns:1fr}}
+.ig-quad{border-radius:16px;background:var(--qb);border:1px solid rgba(0,0,0,.07);padding:14px 16px;color:#1B262C;position:relative;overflow:hidden}
+.ig-quad::before{content:"";position:absolute;left:0;top:0;bottom:0;width:6px;background:var(--qc)}
+.ig-qh{display:flex;gap:10px;align-items:center}
+.ig-qi{width:40px;height:40px;border-radius:12px;background:var(--qc);color:#fff;display:grid;place-items:center;flex:none}
+.ig-qh b{display:block;font-size:15px;color:var(--qc)}
+.ig-qh small{display:block;font-size:12px;color:#4A575E;line-height:1.3}
+.ig-qn{margin-left:auto;font:800 28px var(--f-display);color:var(--qc)}
+.ig-quad ul{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:6px;font-size:13px}
+.ig-quad li{display:grid;grid-template-columns:22px minmax(0,1fr) auto;gap:8px;align-items:center}
+.ig-quad li span{width:22px;height:22px;border-radius:50%;background:var(--qc);color:#fff;font:800 11px var(--f-body);display:grid;place-items:center}
+.ig-quad li em{font-style:normal;font-weight:700;color:var(--qc)}
+.ig-quad p{margin:10px 0 0;font-size:13px;color:#4A575E}
+.ig-g4 .d-gauge{min-width:140px}
+.ig-tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}
+.ig-tile{background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.ig-tile header{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:12px 14px;background:var(--tc);color:#fff}
+.ig-tile header span{font-weight:700;font-size:14px;line-height:1.25}
+.ig-tile header b{font:800 24px var(--f-display);background:rgba(255,255,255,.22);border-radius:10px;padding:2px 10px}
+.ig-trow{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:7px 14px;font-size:13px;border-top:1px solid var(--line)}
+.ig-trow span{display:inline-flex;align-items:center;gap:6px;color:var(--muted)}
+.ig-trow:first-of-type{border-top:0}
+.ig-stars{display:inline-flex !important;align-items:center;gap:2px !important}
+.ig-stars i{width:11px;height:11px;border-radius:3px;background:var(--surface-2)}
+.ig-stars i.on{background:#E0A100}.ig-stars i.half{background:linear-gradient(90deg,#E0A100 50%,var(--surface-2) 50%)}
+.ig-stars b{margin-left:6px;color:var(--ink);font-size:13px}
+.ig-na{color:var(--muted)}
+.ig-tl{display:flex;gap:0;overflow-x:auto;padding:6px 2px 4px}
+.ig-tlp{flex:1 0 150px;display:grid;justify-items:center;text-align:center;gap:6px;position:relative;font-size:13px;color:var(--muted)}
+.ig-tlp::before{content:"";position:absolute;top:21px;left:0;right:0;height:2px;background:var(--line);z-index:0}
+.ig-tlp:first-child::before{left:50%}.ig-tlp:last-child::before{right:50%}
+.ig-tlc{position:relative;z-index:1;width:44px;height:44px;border-radius:50%;border:3px solid;background:var(--surface);display:grid;place-items:center;font:800 17px var(--f-display)}
+.ig-tlk{width:2px;height:14px}
+.ig-tlp b{font-size:14px}
+.ig-tlp span:last-child{line-height:1.45}
+.ig-tlp span b{color:var(--ink);font-size:13px}
+.ig-leg{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:12.5px;color:var(--muted);margin-bottom:8px}
+.ig-leg i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px}
+.ig-det summary{cursor:pointer;font-weight:700;padding:14px 18px}
+.ig-det .tbl-wrap{margin:0 14px 14px}
+.ig-resp{padding:0;overflow:hidden;border-top:5px solid var(--rc)}
+.ig-resp header{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:14px 18px;background:color-mix(in srgb,var(--rc) 7%,var(--surface))}
+.ig-rno{font:800 18px var(--f-display);color:var(--rc);margin-right:6px}
+.ig-chip{display:inline-flex;align-items:center;gap:6px;border-radius:999px;padding:4px 11px;background:var(--surface);border:1px solid var(--line);font-size:13px}
+.ig-qa{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--line)}
+@media (max-width:760px){.ig-qa{grid-template-columns:1fr}}
+.ig-qt{display:grid;grid-template-columns:30px minmax(0,1fr);gap:10px;padding:11px 16px;background:var(--surface);align-items:start}
+.ig-qno{width:30px;height:30px;border-radius:9px;background:color-mix(in srgb,var(--rc) 14%,var(--surface));color:var(--rc);font:800 12px var(--f-mono);display:grid;place-items:center}
+.ig-qt small{display:block;color:var(--muted);font-size:12px;line-height:1.35;margin-bottom:4px}
+.ig-qt b{font-size:14px}
+.ig-dots{display:inline-flex;align-items:center;gap:4px}
+.ig-dots i{width:16px;height:8px;border-radius:4px;background:var(--surface-2)}
+.ig-dots i.on{background:var(--dc)}
+.ig-dots b{margin-left:6px}
+.ig-pills{display:flex;flex-wrap:wrap;gap:5px}
+.ig-pills span{border-radius:999px;padding:3px 10px;font-size:12.5px;font-weight:600;background:color-mix(in srgb,var(--rc) 12%,var(--surface));color:var(--ink)}
+.ig-quote{margin:0;padding:14px 18px 16px 22px;border-top:1px solid var(--line);font-size:15px;font-style:italic;position:relative}
+.ig-quote::before{content:"";position:absolute;left:0;top:0;bottom:0;width:5px;background:#E0A100}
+.ig-quote small{display:block;font-style:normal;color:var(--muted);font-size:12px;margin-bottom:4px}
+/* --- 16:9 slaydlar --- */
+.ig-root{width:1600px}
+.ig-slide{width:1600px;height:900px;box-sizing:border-box;padding:34px 44px 0;background:#F4F7F7;display:flex;flex-direction:column;gap:20px;overflow:hidden;position:relative}
+.ig-sh{display:flex;align-items:center;gap:16px;padding-bottom:16px;border-bottom:3px solid #08807F}
+.ig-sh img{width:50px;height:50px}
+.ig-sh h2{margin:0;font:800 34px/1.1 var(--f-display);color:#0B2E4A}
+.ig-sh p{margin:4px 0 0;font-size:16px;color:#5B6B74}
+.ig-sh em{margin-left:auto;font-style:normal;font-size:14px;background:#fff;border:1px solid #D5DEDD;border-radius:999px;padding:8px 16px;color:#36444C}
+.ig-body{flex:1;min-height:0;display:flex;flex-direction:column}
+.ig-body > div{flex:1;min-height:0}
+.ig-root .ig-s21,.ig-root .ig-s11,.ig-root .ig-s111{align-items:stretch}
+.ig-root .d-col{grid-auto-rows:1fr}
+.ig-root .d-card{padding:22px 26px}
+.ig-root .d-card h3{font-size:21px}
+.ig-root .d-card header p{font-size:14px}
+.ig-root .ig-rbs{gap:15px}
+.ig-root .ig-rbl{font-size:16px}
+.ig-root .ig-arw,.ig-root .ig-arb{height:30px}
+.ig-root .ig-arb b{font-size:15px}
+.ig-root .ig-arb i{right:-15px;border-left-width:15px;border-top-width:15px;border-bottom-width:15px}
+.ig-root .ig-num{width:34px;height:34px;font-size:15px}
+.ig-root .ig-rb{grid-template-columns:34px minmax(0,1fr)}
+.ig-root .d-donut svg{width:210px;height:210px}
+.ig-root .d-leg{font-size:15.5px;gap:11px}
+.ig-root .d-gauge svg{width:150px;height:150px}
+.ig-root .d-gauge{font-size:12px}
+.ig-root .d-legend{font-size:14px}
+.ig-sf{display:flex;justify-content:space-between;padding:12px 0 16px;font-size:13px;color:#7A8A92;border-top:1px solid #DCE4E3;margin-top:auto}
+.ig-s21{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:18px;align-items:start}
+.ig-s11{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:start}
+.ig-s111{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:start}
+.ig-q1{grid-template-columns:1fr !important;gap:10px}
+.ig-root .ig-quad{padding:10px 14px}
+.ig-root .ig-quad ul{margin-top:6px}
+.ig-cov{padding:0;flex-direction:row;background:linear-gradient(120deg,#0B2E4A 0%,#0A5A6B 55%,#08807F 100%);color:#fff}
+.ig-cover{display:grid;grid-template-columns:1.05fr 1fr;width:100%;height:100%;position:relative}
+.ig-cover::after{content:"";position:absolute;left:0;right:0;bottom:46px;height:5px;background:repeating-linear-gradient(90deg,#F5C518 0 60px,transparent 60px 100px);opacity:.75}
+.ig-cl{padding:90px 70px;display:flex;flex-direction:column;align-items:flex-start;gap:14px}
+.ig-cl img{width:86px;height:86px;background:#fff;border-radius:22px;padding:10px}
+.ig-cl .eyebrow{color:#9BE3DC;letter-spacing:.18em}
+.ig-cl h1{margin:6px 0 0;font:800 56px/1.08 var(--f-display);color:#fff}
+.ig-cl p{margin:0;font-size:20px;color:rgba(255,255,255,.85)}
+.ig-cp{display:inline-block;border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:8px 16px;font-size:15px;background:rgba(255,255,255,.08)}
+.ig-cr{padding:90px 70px 90px 10px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-content:center}
+.ig-bk{border-radius:22px;background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.18);padding:20px 22px;display:grid;gap:4px}
+.ig-bk span{width:58px;height:58px;border-radius:16px;display:grid;place-items:center;background:var(--kc);color:#0B2E4A}
+.ig-bk b{font:800 44px/1.1 var(--f-display);color:#fff;margin-top:8px}
+.ig-bk small{font-size:15px;color:rgba(255,255,255,.82)}
+/* --- Boshqaruv paneli --- */
+.dsh{display:grid;gap:16px;min-width:0}
+.d-hero{position:relative;overflow:hidden;border-radius:18px;padding:26px 28px;color:#fff;display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap;
+  background:linear-gradient(120deg,#0B2E4A 0%,#0A5A6B 55%,#08807F 100%)}
+.d-hero::before{content:"";position:absolute;inset:0;opacity:.13;pointer-events:none;background:repeating-linear-gradient(135deg,#fff 0 1px,transparent 1px 22px),repeating-linear-gradient(45deg,#fff 0 1px,transparent 1px 22px)}
+.d-hero::after{content:"";position:absolute;left:0;right:0;bottom:14px;height:3px;opacity:.5;background:repeating-linear-gradient(90deg,#F5C518 0 34px,transparent 34px 58px)}
+.d-hero > *{position:relative}
+.d-hero h1{font:700 28px/1.15 var(--f-display);margin:0;color:#fff}
+.d-hero p{margin:6px 0 0;color:rgba(255,255,255,.82);font-size:14px}
+.d-hero-r{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.d-pills{display:flex;gap:6px;flex-wrap:wrap}
+.d-pills button,.d-pdf{display:inline-flex;align-items:center;gap:6px;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.1);color:#fff;border-radius:10px;padding:8px 13px;font:600 13px var(--f-body);cursor:pointer}
+.d-pills button:hover,.d-pdf:hover{background:rgba(255,255,255,.2)}
+.d-pills button[aria-selected="true"]{background:#fff;color:#0B2E4A;border-color:#fff}
+.d-pdf{background:#F5C518;color:#14212A;border-color:#F5C518}
+.d-pdf:hover{background:#FFD43B}
+.d-pdf[disabled]{opacity:.55;cursor:default}
+.d-range{display:flex;gap:12px;flex-wrap:wrap;padding:14px 16px}
+.d-range .field{min-width:180px;flex:1}
+.d-tabs{display:flex;gap:4px;border-bottom:1px solid var(--line);overflow-x:auto}
+.d-tabs button{border:0;background:transparent;padding:10px 14px;font:600 14px var(--f-body);color:var(--muted);border-bottom:2.5px solid transparent;margin-bottom:-1px;white-space:nowrap;cursor:pointer}
+.d-tabs button[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--sign)}
+.d-region{display:grid;gap:6px;padding:14px 16px}
+.d-region label{font:700 11px var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.d-region select{width:100%}
+.d-kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+@media (max-width:1100px){.d-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:520px){.d-kpis{grid-template-columns:1fr}}
+.d-kpi{padding:16px 18px 12px;display:flex;flex-direction:column;gap:2px;min-height:138px}
+.d-kh{display:flex;justify-content:space-between;align-items:flex-start;gap:8px;font-size:13px;color:var(--muted)}
+.d-kh i{width:38px;height:38px;border-radius:11px;display:grid;place-items:center;flex:none}
+.d-kh svg{width:20px;height:20px}
+.d-kv{font:700 30px/1.1 var(--f-display);font-variant-numeric:tabular-nums;letter-spacing:-.01em}
+.d-ks{font-size:12.5px;color:var(--muted)}
+.d-ks b{color:var(--ink)}
+.d-badge{align-self:flex-start;margin-top:6px;font:700 11.5px var(--f-body);padding:3px 8px;border-radius:6px}
+.d-spark{width:100%;height:40px;margin-top:auto;display:block}
+.d-grid{display:grid;gap:14px;align-items:start}
+.d-grid > .d-card{height:100%}
+.d-grid.g-21{grid-template-columns:minmax(0,2fr) minmax(0,1fr)}
+.d-grid.g-11{grid-template-columns:repeat(2,minmax(0,1fr))}
+.d-grid.g-111{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media (max-width:1100px){.d-grid.g-21,.d-grid.g-111{grid-template-columns:1fr}}
+@media (max-width:820px){.d-grid.g-11{grid-template-columns:1fr}}
+.d-col{display:grid;gap:14px;align-content:start}
+.d-card{padding:18px 20px;min-width:0}
+.d-card header{margin-bottom:12px}
+.d-card h3{margin:0;font:700 16px/1.3 var(--f-body)}
+.d-card header p{margin:3px 0 0;font-size:12.5px;color:var(--muted)}
+.d-card.d-plain header{display:none}
+.d-legend{display:flex;gap:16px;justify-content:flex-end;font-size:12.5px;color:var(--muted);margin:-6px 0 4px}
+.d-legend i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px}
+.d-line{width:100%;height:auto;display:block}
+.d-donut{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.d-donut svg{width:150px;height:150px;flex:none;color:var(--ink)}
+.d-leg{list-style:none;margin:0;padding:0;display:grid;gap:8px;flex:1;min-width:180px;font-size:13.5px}
+.d-leg li{display:grid;grid-template-columns:10px minmax(0,1fr) auto 38px;gap:8px;align-items:center}
+.d-leg i{width:10px;height:10px;border-radius:50%}
+.d-leg b{font-variant-numeric:tabular-nums}
+.d-leg em{font-style:normal;color:var(--muted);font-size:12px;text-align:right}
+.d-gauges{display:flex;justify-content:space-around;gap:10px;flex-wrap:wrap}
+.d-gauge{display:grid;justify-items:center;gap:4px;font:700 10.5px var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.d-gauge svg{width:104px;height:104px;color:var(--ink)}
+.d-gauges .d-gauge{flex:1;min-width:110px}
+.d-hb{display:grid;gap:11px}
+.d-hbr{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:5px 10px;font-size:13.5px}
+.d-hbr .v{color:var(--muted);font-size:12.5px;font-variant-numeric:tabular-nums}
+.d-hbr .v b{color:var(--ink);font-size:13.5px}
+.d-hbr .t{grid-column:1/-1;height:9px;background:var(--surface-2);border-radius:5px;overflow:hidden}
+.d-hbr .t span{display:block;height:100%;border-radius:5px}
+.d-vb{width:100%;height:auto;display:block;color:var(--ink)}
+.d-empty{font-size:14px;margin:6px 0}
+.d-map .map-legend{margin-top:6px}
+/* PDF infografika sahifalari (ekrandan tashqarida, doim yorug' rejimda) */
+.ig-root{position:fixed;left:-12000px;top:0;width:1600px;
+  --bg:#F4F7F7;--surface:#FFFFFF;--surface-2:#E8EEED;--ink:#14212A;--muted:#5B6B74;--line:#D5DEDD;--sign:#08807F;color:#14212A}
+.ig-page{width:1100px;min-height:1556px;box-sizing:border-box;padding:38px 40px 50px;background:#F4F7F7;display:grid;gap:18px;align-content:start}
+.ig-top{display:flex;align-items:center;gap:12px;font-size:13px;color:#5B6B74}
+.ig-top img{width:40px;height:40px}
+.ig-top b{display:block;font:800 16px var(--f-display);color:#0B2E4A;letter-spacing:.02em}
+.ig-top em{margin-left:auto;font-style:normal;background:#fff;border:1px solid #D5DEDD;border-radius:999px;padding:6px 12px}
+.ig-hero{border-radius:16px;padding:22px 26px;color:#fff;background:linear-gradient(120deg,#0B2E4A 0%,#0A5A6B 55%,#08807F 100%)}
+.ig-hero h1{margin:0;font:700 30px/1.15 var(--f-display);color:#fff}
+.ig-hero p{margin:6px 0 0;color:rgba(255,255,255,.85);font-size:14px}
+.ig-root .card{background:#fff;border:1px solid #D5DEDD;box-shadow:none}
+.ig-root .d-grid.g-21{grid-template-columns:minmax(0,2fr) minmax(0,1fr)}
+.ig-root .d-grid.g-11{grid-template-columns:repeat(2,minmax(0,1fr))}
+.ig-root .d-grid.g-111{grid-template-columns:repeat(3,minmax(0,1fr))}
+.ig-root .d-kpis{grid-template-columns:repeat(4,minmax(0,1fr))}
+.ig-root .map-attr{display:none}
+.ig-p{background:#fff;border:1px solid #D5DEDD;border-radius:14px;padding:30px 36px;font-size:21px;line-height:1.7;white-space:pre-wrap;margin:0}
 .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
 .qr-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
 @media (max-width:700px){.qr-grid{grid-template-columns:1fr}}
@@ -566,7 +782,7 @@ const S = {
   responses: [], starts: { citizen: 0, expert: 0 }, topics: [], audit: [], adminLogged: false, loading: false, loadErr: '', loadedAt: 0,
   sv: null, done: {},
   resAud: 'citizen',
-  adm: { tab: 'overview', aud: 'citizen', region: 'all', from: '', to: '', hideSmall: true,
+  adm: { tab: 'overview', aud: 'citizen', region: 'all', from: '', to: '', hideSmall: true, dPeriod: 'all', dFrom: '', dTo: '', dRegion: 'all', dTab: 'general',
          mapMetric: 'cn', cmpOpen: '', xAud: 'citizen', xRow: 'c02', xCol: 'c04', trAud: 'citizen', trQ: 'c04', trBy: 'month', rrStatus: 'all', rAud: 'citizen', rPage: 0, rSearch: '', wordFull: false, tAud: 'citizen', tStatus: 'new', tTheme: '', qeAud: 'citizen', exportWeek: true, exportMerge: true },
   login: { email: '', err: '', busy: false },
   xBusy: '', xErr: '', part: null, partAud: 'all', scores: [], reports: [], startRows: [], signed: {}, resMap: 'n',
@@ -1113,7 +1329,7 @@ function viewPrivacy(){
 }
 
 /* ----- Admin ----- */
-const ADM_TABS = [['overview','Мониторинг'],['responses','Барча жавоблар'],['analysis','Натижалар таҳлили'],['map','Ҳудудлар харитаси'],['compare','Аҳоли ва мутахассислар'],['cross','Кесишма таҳлили'],['trend','Вақт бўйича ўзгариш'],['matrix','Муаммолар матрицаси'],['regions','Ҳудудлар жадвали'],['texts','Очиқ жавоблар'],['topics','Тадқиқот портфели'],['commission','Эксперт комиссияси'],['roadrep','Муаммо хабарлари'],['links','Таклиф ҳаволалари'],['reports','Ҳисоботлар'],['config','Сўров созламалари'],['audit','Аудит журнали']];
+const ADM_TABS = [['overview','Бошқарув панели'],['responses','Барча жавоблар'],['analysis','Натижалар таҳлили'],['map','Ҳудудлар харитаси'],['compare','Аҳоли ва мутахассислар'],['cross','Кесишма таҳлили'],['trend','Вақт бўйича ўзгариш'],['matrix','Муаммолар матрицаси'],['regions','Ҳудудлар жадвали'],['texts','Очиқ жавоблар'],['topics','Тадқиқот портфели'],['commission','Эксперт комиссияси'],['roadrep','Муаммо хабарлари'],['links','Таклиф ҳаволалари'],['reports','Ҳисоботлар'],['config','Сўров созламалари'],['audit','Аудит журнали']];
 const ADM_GROUPS = [['Натижалар',['overview','responses','analysis','map']],['Таҳлил',['compare','cross','trend','matrix','regions']],['Илмий жараён',['texts','topics','commission']],['Мурожаатлар',['roadrep']],['Бошқарув',['links','reports','config','audit']]];
 function viewAdmin(){
   if (!SB_OK) return `<div class="wrap"><div class="card login"><span class="tag warn">${T('Созланмаган')}</span><h1>${T('Платформа базага уланмаган')}</h1><p class="muted">${T('config.js файлига Supabase лойиҳа манзили ва калитини киритинг. Батафсил қадамлар ЙЎРИҚНОМА файлида.')}</p></div></div>`;
@@ -1141,7 +1357,7 @@ function viewAdmin(){
     <div class="rm-top"><span>${esc(S.email)}</span><span class="row" style="gap:6px"><button class="btn btn-ghost btn-sm" data-act="refresh" ${S.loading ? 'disabled' : ''}>${T(S.loading ? 'Юкланмоқда…' : 'Янгилаш')}</button><button class="btn btn-ghost btn-sm" data-act="logout">${T('Чиқиш')}</button></span></div>
     <div class="rm-g">${ADM_GROUPS.map(([g, keys]) => { const c = keys.reduce((x, k) => x + cntOf(k), 0); return `<button data-act="admTab" data-v="${keys[0]}" aria-current="${curG[0] === g}">${T(g)}${c ? ` <span class="cnt">${c}</span>` : ''}</button>`; }).join('')}</div>
     <div class="rm-t">${curG[1].map(k => `<button data-act="admTab" data-v="${k}" aria-current="${tab === k}">${T(ADM_TABS.find(t => t[0] === k)[1])}${cntOf(k) ? `<span class="cnt">${cntOf(k)}</span>` : ''}</button>`).join('')}</div></nav>`;
-  const fn = { map: admMap, compare: admCompare, cross: admCross, trend: admTrend, matrix: admMatrix, commission: admCommission, roadrep: admRoadReports, responses: admResponses, links: admLinks, overview: admOverview, analysis: admAnalysis, regions: admRegions, texts: admTexts, topics: admTopics, reports: admReports, config: admConfig, audit: admAudit }[tab];
+  const fn = { map: admMap, compare: admCompare, cross: admCross, trend: admTrend, matrix: admMatrix, commission: admCommission, roadrep: admRoadReports, responses: admResponses, links: admLinks, overview: dashHTML, analysis: admAnalysis, regions: admRegions, texts: admTexts, topics: admTopics, reports: admReports, config: admConfig, audit: admAudit }[tab];
   return `<div class="wrap"><div class="adm">${rail}${railM}<div class="adm-main">${S.loadErr ? `<div class="notice bad"><div><b>${T('Маълумотларни юклаб бўлмади.')}</b> ${esc(S.loadErr)}</div></div>` : ''}${fn()}</div></div></div>`;
 }
 const audSeg = (key, v) => `<div class="tabs" role="tablist">${['citizen','expert'].map(a => `<button role="tab" data-act="admSet" data-k="${key}" data-v="${a}" aria-selected="${v===a}">${T(AUD_LABEL[a])}</button>`).join('')}</div>`;
@@ -1217,7 +1433,7 @@ function admAnalysis(){
       `<div class="qgrid">${qs(aud).map((q,i) => ({q,i})).filter(({q}) => q.type !== 'text').map(({q,i}) => qCard(q, i, aggQ(q, list), aud, { hide: S.adm.hideSmall })).join('')}
         ${textQ ? `<article class="card qc"><span class="eyebrow">${T('Очиқ савол')}</span><h4>${T(qText(textQ))}</h4><div class="nline">n = ${fmt(aggQ(textQ, list).n)}</div><button class="btn btn-ghost btn-sm" data-act="admTab" data-v="texts">${T('Очиқ жавобларни кўриш')}</button></article>` : ''}</div>`}`;
 }
-function admRegions(){
+function admRegionsOld(){
   const hide = S.adm.hideSmall;
   const lc = completed('citizen'), le = completed('expert');
   const rc = regionCounts(lc), re = regionCounts(le);
@@ -1381,7 +1597,7 @@ function findingsHTML(){
       ${!f.length ? `<p class="muted">${T('Ҳали жавоб йўқ.')}</p>` : `<ul class="kf">${f.map(([k, v, p, nn]) => `<li><span class="muted">${esc(k)}</span><b>${esc(v)}${p ? ' <span class="kfp">' + esc(p) + '</span>' : ''}</b><small>n = ${fmt(nn)}</small></li>`).join('')}</ul>`}</div>`; });
   return `<div class="stack"><h3 style="font-size:18px;margin:0">${T('Асосий хулосалар')}</h3><div class="split">${blocks.join('')}</div></div>`;
 }
-function admResponses(){
+function admResponsesOld(){
   const f = S.adm, aud = f.rAud || 'citizen', per = 20;
   const order = sortedResp(aud), total = order.length, numOf = new Map(order.map((r, i) => [r.id, total - i]));
   const Q = SURVEYS[aud];
@@ -1402,9 +1618,9 @@ function exportCard(){
   const has = completed().length > 0, b = S.xBusy;
   return `<div class="card panel stack"><h3 style="margin:0">${T('Ҳисобот файлларини юклаб олиш')}</h3>
     <p class="muted">${T('Файллар барча жавоблар асосида тайёрланади ва ички фойдаланиш учун мўлжалланган.')}</p>
-    <ul class="checks" style="font-size:14px"><li>${T('PDF: инфографика, ҳар бир савол бўйича диаграмма, ҳудудлар жадвали ва методика.')}</li><li>${T('Word: таҳрирланадиган ҳисобот, диаграммалар ва жадваллар билан.')}</li><li>${T('Excel: натижалар, ҳудудлар ва ҳар бир анкета алоҳида варақларда.')}</li></ul>
+    <ul class="checks" style="font-size:14px"><li>${T('PDF инфографика: бошқарув панели кўринишидаги ҳисобот — кўрсаткичлар, диаграммалар, харита. «Бошқарув панели»да танланган давр ва ҳудуд бўйича тузилади.')}</li><li>${T('PDF батафсил: ҳар бир савол бўйича диаграмма, ҳудудлар жадвали ва методика.')}</li><li>${T('Word: таҳрирланадиган ҳисобот, диаграммалар ва жадваллар билан.')}</li><li>${T('Excel: натижалар, ҳудудлар ва ҳар бир анкета алоҳида варақларда.')}</li></ul>
     <label class="check"><input type="checkbox" id="x-full" data-set="wordFull" ${S.adm.wordFull ? 'checked' : ''}><span>${T('Word файлига ҳар бир анкетани саволлари билан тўлиқ қўшиш')}</span></label>
-    <div class="row"><button class="btn btn-primary" data-act="xfile" data-v="pdf" ${!has || b ? 'disabled' : ''}>${T('PDF ҳисобот')}</button><button class="btn btn-primary" data-act="xfile" data-v="docx" ${!has || b ? 'disabled' : ''}>Word (.docx)</button><button class="btn btn-primary" data-act="xfile" data-v="xlsx" ${!has || b ? 'disabled' : ''}>Excel (.xlsx)</button></div>
+    <div class="row"><button class="btn btn-primary" data-act="xfile" data-v="pdf" ${!has || b ? 'disabled' : ''}>${T('PDF инфографика')}</button><button class="btn btn-primary" data-act="xfile" data-v="pdfq" ${!has || b ? 'disabled' : ''}>${T('PDF батафсил (ҳар бир савол)')}</button><button class="btn btn-primary" data-act="xfile" data-v="docx" ${!has || b ? 'disabled' : ''}>Word (.docx)</button><button class="btn btn-primary" data-act="xfile" data-v="xlsx" ${!has || b ? 'disabled' : ''}>Excel (.xlsx)</button></div>
     ${b ? `<div class="notice info"><div><b>${T('Тайёрланмоқда…')}</b> ${esc(b)}</div></div>` : ''}
     ${S.xErr ? `<div class="notice bad"><div>${esc(S.xErr)}</div></div>` : ''}
     ${!has ? `<p class="muted" style="font-size:14px">${T('Файл яратиш учун камида битта тугалланган жавоб керак.')}</p>` : ''}</div>`;
@@ -1423,9 +1639,9 @@ const fileBase = () => 'yol-ilmi-hisobot-' + todayBucket();
 const C_CIT = '#08807F', C_EXP = '#3D6590';
 async function runExport(kind){
   if (S.xBusy) return;
-  S.xErr = ''; S.xBusy = { pdf: tt('PDF ҳисобот'), docx: 'Word', xlsx: 'Excel' }[kind]; render();
+  S.xErr = ''; S.xBusy = { pdf: tt('PDF инфографика'), pdfq: tt('PDF батафсил'), docx: 'Word', xlsx: 'Excel' }[kind]; render();
   try {
-    if (kind === 'xlsx') await exportXlsx(); else if (kind === 'docx') await exportDocx(); else await exportPdf();
+    if (kind === 'xlsx') await exportXlsx(); else if (kind === 'docx') await exportDocx(); else if (kind === 'pdfq') await exportPdf(); else await exportInfographic();
     await audit('export', fileBase() + '.' + kind); toast(tt('Файл тайёр'));
   } catch(e){ console.error(e); S.xErr = tt('Файлни тайёрлаб бўлмади. Интернет алоқасини текшириб, қайта уриниб кўринг.'); }
   S.xBusy = ''; render();
@@ -1581,6 +1797,472 @@ async function exportPdf(){
     downloadBlob(pdf.output('blob'), fileBase() + '.pdf');
   } finally { box.remove(); }
 }
+/* ===== Boshqaruv paneli (dashboard) ===== */
+const DPAL = ['#08807F','#3D6590','#E0A100','#7B5EA7','#D9480F','#2F9E44','#C2255C','#94A3B8'];
+const D_GRID = 'rgba(120,135,145,.22)', D_TXT = '#6B7C86';
+const DPERIODS = [['all','Барчаси'],['year','Жорий йил'],['m12','Охирги 12 ой'],['m1','Охирги 30 кун'],['range','Оралиқ']];
+const DTABS = [['general','Умумий кўриниш'],['citizen','Аҳоли'],['expert','Мутахассислар'],['reports','Мурожаатлар']];
+const dAddDays = (d, n) => { const x = new Date(d + 'T00:00:00Z'); x.setUTCDate(x.getUTCDate() + n); return x.toISOString().slice(0, 10); };
+function dRange(){
+  const f = S.adm, t = todayBucket();
+  if (f.dPeriod === 'year') return [t.slice(0, 4) + '-01-01', t];
+  if (f.dPeriod === 'm12') return [dAddDays(t, -365), t];
+  if (f.dPeriod === 'm1') return [dAddDays(t, -29), t];
+  if (f.dPeriod === 'range') return [f.dFrom || '', f.dTo || ''];
+  return ['', ''];
+}
+const dRegOk = (reg) => { const v = S.adm.dRegion; return v === 'all' || (v === 'none' ? reg == null : reg === +v); };
+function dList(aud){
+  const [a, b] = dRange();
+  return completed(aud).filter(r => dRegOk(r.region) && (!a || r.date_bucket >= a) && (!b || r.date_bucket <= b));
+}
+function dReports(){
+  const [a, b] = dRange();
+  return S.reports.filter(r => { const d = (r.created_at || '').slice(0, 10); return dRegOk(r.region) && (!a || d >= a) && (!b || d <= b); });
+}
+function dPeriodLabel(){
+  const f = S.adm, [a, b] = dRange();
+  const p = tt((DPERIODS.find(x => x[0] === f.dPeriod) || DPERIODS[0])[1]);
+  const reg = f.dRegion === 'all' ? tt('Барча ҳудудлар') : f.dRegion === 'none' ? tt('Ҳудуд кўрсатилмаган') : tt(REGIONS[+f.dRegion]);
+  return p + (a || b ? ' (' + (a ? dmy(a) : '…') + ' — ' + (b ? dmy(b) : '…') + ')' : '') + ' · ' + reg;
+}
+/* Davr bo'yicha guruhlash: qisqa davrda kunlar, uzunida oylar */
+function dBuckets(list){
+  const [a0, b0] = dRange(), t = todayBucket();
+  const dates = list.map(r => r.date_bucket).filter(Boolean).sort();
+  const a = a0 || dates[0] || t, b = b0 || t;
+  const span = (Date.parse(b) - Date.parse(a)) / 864e5;
+  const keys = [];
+  if (span <= 62){ for (let d = a; d <= b && keys.length < 70; d = dAddDays(d, 1)) keys.push(d); return { keys, key: r => r.date_bucket, label: k => k.slice(8, 10) + '.' + k.slice(5, 7), daily: true }; }
+  let y = +a.slice(0, 4), m = +a.slice(5, 7);
+  const ey = +b.slice(0, 4), em = +b.slice(5, 7);
+  while ((y < ey || (y === ey && m <= em)) && keys.length < 60){ keys.push(y + '-' + String(m).padStart(2, '0')); m++; if (m > 12){ m = 1; y++; } }
+  const MON = ['Ян','Фев','Мар','Апр','Май','Июн','Июл','Авг','Сен','Окт','Ноя','Дек'];
+  return { keys, key: r => (r.date_bucket || '').slice(0, 7), label: k => tt(MON[+k.slice(5, 7) - 1]) + (keys.length > 12 ? ' ' + k.slice(2, 4) : ''), daily: false };
+}
+function dSeries(list, bk){ return bk.keys.map(k => list.filter(r => bk.key(r) === k).length); }
+
+/* --- SVG/HTML grafik qismlari --- */
+function dSpark(vals, color){
+  const W = 220, H = 44, n = vals.length;
+  if (n < 2) return `<svg class="d-spark" viewBox="0 0 ${W} ${H}"></svg>`;
+  const max = Math.max(1, ...vals), x = i => i / (n - 1) * W, y = v => H - 4 - v / max * (H - 10);
+  const pts = vals.map((v, i) => x(i).toFixed(1) + ',' + y(v).toFixed(1)).join(' ');
+  return `<svg class="d-spark" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" aria-hidden="true"><polygon points="0,${H} ${pts} ${W},${H}" fill="${color}" fill-opacity=".12"/><polyline points="${pts}" fill="none" stroke="${color}" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/></svg>`;
+}
+function dLine(labels, series, o = {}){
+  const W = 760, H = o.h || 280, L = 40, R = 14, Tp = 16, B = 30, n = labels.length;
+  const max0 = Math.max(1, ...series.flatMap(s => s.vals)); const step = Math.max(1, Math.ceil(max0 / 4)); const top = step * 4;
+  const x = i => n < 2 ? L + (W - L - R) / 2 : L + i / (n - 1) * (W - L - R), y = v => Tp + (H - Tp - B) * (1 - v / top);
+  let g = '';
+  for (let k = 0; k <= 4; k++){ const v = step * k; g += `<line x1="${L}" x2="${W - R}" y1="${y(v)}" y2="${y(v)}" stroke="${D_GRID}"/><text x="${L - 8}" y="${y(v) + 4}" text-anchor="end" font-size="11" fill="${D_TXT}">${fmt(v)}</text>`; }
+  const every = Math.ceil(n / 12);
+  labels.forEach((l, i) => { if (i % every === 0 || i === n - 1) g += `<text x="${x(i)}" y="${H - 8}" text-anchor="middle" font-size="11" fill="${D_TXT}">${esc(l)}</text>`; });
+  series.forEach((s, si) => {
+    const pts = s.vals.map((v, i) => x(i).toFixed(1) + ',' + y(v).toFixed(1)).join(' ');
+    if (si === 0 && n > 1) g += `<polygon points="${x(0)},${y(0)} ${pts} ${x(n - 1)},${y(0)}" fill="${s.color}" fill-opacity=".10"/>`;
+    if (n > 1) g += `<polyline points="${pts}" fill="none" stroke="${s.color}" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>`;
+    if (n <= 31) s.vals.forEach((v, i) => { if (v) g += `<circle cx="${x(i)}" cy="${y(v)}" r="3.2" fill="#fff" stroke="${s.color}" stroke-width="2"><title>${esc(labels[i])}: ${v}</title></circle>`; });
+  });
+  return `<svg class="d-line" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(o.aria || '')}">${g}</svg>`;
+}
+function dDonut(items, center, sub){
+  const tot = items.reduce((a, x) => a + x.v, 0), R = 62, C = 2 * Math.PI * R;
+  let off = 0, arcs = '';
+  if (!tot) arcs = `<circle cx="80" cy="80" r="${R}" fill="none" stroke="${D_GRID}" stroke-width="20"/>`;
+  else items.forEach(it => { if (!it.v) return; const len = it.v / tot * C; arcs += `<circle cx="80" cy="80" r="${R}" fill="none" stroke="${it.color}" stroke-width="20" stroke-dasharray="${len.toFixed(2)} ${(C - len).toFixed(2)}" stroke-dashoffset="${(-off).toFixed(2)}" transform="rotate(-90 80 80)"><title>${esc(it.label)}: ${it.v}</title></circle>`; off += len; });
+  return `<div class="d-donut"><svg viewBox="0 0 160 160" aria-hidden="true">${arcs}<text x="80" y="82" text-anchor="middle" font-size="26" font-weight="700" fill="currentColor">${esc(center != null ? center : fmt(tot))}</text><text x="80" y="102" text-anchor="middle" font-size="10" letter-spacing="1" fill="${D_TXT}">${esc(sub || tt('ЖАМИ'))}</text></svg>
+    <ul class="d-leg">${items.map(it => `<li><i style="background:${it.color}"></i><span>${esc(it.label)}</span><b>${fmt(it.v)}</b><em>${tot ? Math.round(it.v / tot * 100) : 0}%</em></li>`).join('')}</ul></div>`;
+}
+function dGauge(p, label, color, val){
+  const R = 52, C = 2 * Math.PI * R, v = p == null ? 0 : Math.max(0, Math.min(100, p));
+  return `<div class="d-gauge"><svg viewBox="0 0 130 130" aria-hidden="true"><circle cx="65" cy="65" r="${R}" fill="none" stroke="${D_GRID}" stroke-width="11"/><circle cx="65" cy="65" r="${R}" fill="none" stroke="${color}" stroke-width="11" stroke-linecap="round" stroke-dasharray="${(v / 100 * C).toFixed(2)} ${C.toFixed(2)}" transform="rotate(-90 65 65)"/><text x="65" y="70" text-anchor="middle" font-size="22" font-weight="700" fill="currentColor">${esc(val != null ? val : (p == null ? '—' : Math.round(p) + '%'))}</text></svg><span>${esc(label)}</span></div>`;
+}
+function dHbars(items, total, color, o = {}){
+  if (!total) return `<p class="muted d-empty">${T('Танланган давр ва ҳудуд бўйича жавоб йўқ.')}</p>`;
+  const max = Math.max(1, ...items.map(x => x.v));
+  return `<div class="d-hb">${items.map((it, i) => `<div class="d-hbr"><span class="l">${esc(it.label)}</span><span class="v"><b>${o.raw ? fmt(it.v) : Math.min(100, Math.round(it.v / total * 100)) + '%'}</b>${o.raw ? '' : ' · ' + fmt(it.v)}</span><span class="t"><span style="width:${(it.v / max * 100).toFixed(1)}%;background:${it.color || (o.multi ? DPAL[i % DPAL.length] : color)}"></span></span></div>`).join('')}</div>`;
+}
+function dVbars(labels, vals, colors){
+  const W = 360, H = 200, B = 34, Tp = 22, n = labels.length, bw = Math.min(46, (W - 20) / n * 0.6), max = Math.max(1, ...vals);
+  let g = `<line x1="8" x2="${W - 8}" y1="${H - B}" y2="${H - B}" stroke="${D_GRID}"/>`;
+  labels.forEach((l, i) => { const cx = 10 + (i + 0.5) * (W - 20) / n, h = vals[i] / max * (H - B - Tp);
+    g += `<rect x="${(cx - bw / 2).toFixed(1)}" y="${(H - B - h).toFixed(1)}" width="${bw.toFixed(1)}" height="${Math.max(0, h).toFixed(1)}" rx="5" fill="${colors[i % colors.length]}"/><text x="${cx}" y="${(H - B - h - 6).toFixed(1)}" text-anchor="middle" font-size="12" font-weight="700" fill="currentColor">${fmt(vals[i])}</text><text x="${cx}" y="${H - 14}" text-anchor="middle" font-size="11" fill="${D_TXT}">${esc(l)}</text>`; });
+  return `<svg class="d-vb" viewBox="0 0 ${W} ${H}" aria-hidden="true">${g}</svg>`;
+}
+const dCard = (title, sub, body, cls = '') => `<section class="card d-card ${cls}"><header><h3>${esc(title)}</h3>${sub ? `<p>${esc(sub)}</p>` : ''}</header>${body}</section>`;
+const dIco = {
+  all: '<path d="M4 19V9m6 10V5m6 14v-7m4 7H2"/>',
+  cit: '<circle cx="9" cy="8" r="3.2"/><path d="M3 20c.6-3.4 3-5 6-5s5.4 1.6 6 5"/><circle cx="17" cy="9" r="2.4"/><path d="M16 14.5c2.6.2 4.4 1.8 5 4.5"/>',
+  exp: '<path d="M3 9l9-5 9 5-9 5-9-5z"/><path d="M7 11.5V16c1.4 1.4 3 2 5 2s3.6-.6 5-2v-4.5"/>',
+  rep: '<path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/>',
+  star: '<path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/>',
+  ok: '<circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.8 2.8L16.5 9.5"/>',
+  map: '<path d="M9 4L3 6.5v13.5l6-2.5 6 2.5 6-2.5V4l-6 2.5z"/><path d="M9 4v13.5M15 6.5V20"/>'
+};
+function dKpi(label, value, sub, icon, color, spark, badge){
+  return `<div class="card d-kpi"><div class="d-kh"><span>${esc(label)}</span><i style="color:${color};background:${color}1F"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${dIco[icon]}</svg></i></div>
+    <div class="d-kv">${esc(value)}</div>${sub ? `<div class="d-ks">${sub}</div>` : ''}${badge ? `<span class="d-badge" style="color:${badge[1]};background:${badge[1]}1A">${esc(badge[0])}</span>` : ''}${spark || ''}</div>`;
+}
+const dMean = (list, qid) => { const v = list.map(r => r.answers && r.answers[qid]).filter(x => typeof x === 'number'); return v.length ? v.reduce((a, b) => a + b, 0) / v.length : null; };
+const d2 = v => v == null ? '—' : v.toFixed(2).replace('.', ',');
+const dShort = (s, n = 34) => { s = tt(s); return s.length > n ? s.slice(0, n - 1) + '…' : s; };
+function dOpt(aud, qid, list, o = {}){
+  const q = SURVEYS[aud].find(x => x.id === qid); const ag = aggQ(q, list);
+  let items = (q.options || []).map((op, i) => ({ label: dShort(op, o.len || 40), v: ag.counts[i] || 0 }));
+  if (o.sort) items = items.slice().sort((a, b) => b.v - a.v);
+  if (o.top) items = items.slice(0, o.top);
+  return { items, n: ag.n, q };
+}
+const dNote = n => `n = ${fmt(n)}${n && n < MIN_N ? ' · ' + tt('кам жавоб, эҳтиёткорлик билан талқин қилинг') : ''}`;
+
+/* --- Bo'limlar --- */
+function dGeneral(){
+  const all = dList(), lc = all.filter(r => r.audience === 'citizen'), le = all.filter(r => r.audience === 'expert'), reps = dReports();
+  const bk = dBuckets(all), sc = dSeries(lc, bk), se = dSeries(le, bk), st = sc.map((v, i) => v + se[i]);
+  const starts = S.adm.dRegion === 'all' && S.adm.dPeriod === 'all' ? S.starts.citizen + S.starts.expert : null;
+  const rate = starts ? Math.min(100, completed().length / Math.max(starts, completed().length) * 100) : null;
+  const rc = regionCounts(all), covered = rc.slice(0, NOREG).filter(Boolean).length;
+  const newR = reps.filter(r => r.status === 'new').length;
+  const regItems = REGIONS.map((r, i) => ({ label: dShort(r, 28), v: rc[i], i })).filter(x => x.v).sort((a, b) => b.v - a.v);
+  const c04 = dMean(lc, 'c04');
+  return `<div class="d-kpis">
+      ${dKpi(tt('Жами жавоблар'), fmt(all.length), `${T('Жами базада')}: <b>${fmt(completed().length)}</b>`, 'all', '#08807F', dSpark(st, '#08807F'))}
+      ${dKpi(tt('Аҳоли'), fmt(lc.length), `${T('Йўл ҳолати баҳоси')}: <b>${d2(c04)}</b> / 5`, 'cit', '#3D6590', dSpark(sc, '#3D6590'))}
+      ${dKpi(tt('Мутахассислар'), fmt(le.length), `${T('Хом ашё истиқболи')}: <b>${d2(dMean(le, 'e08'))}</b> / 5`, 'exp', '#7B5EA7', dSpark(se, '#7B5EA7'))}
+      ${dKpi(tt('Муаммо хабарлари'), fmt(reps.length), `${T('Ҳал қилинди')}: <b>${fmt(reps.filter(r => r.status === 'resolved').length)}</b>`, 'rep', '#D9480F', '', newR ? ['+' + newR + ' ' + tt('янги хабар'), '#D9480F'] : null)}
+    </div>
+    <div class="d-grid g-21">
+      ${dCard(tt(bk.daily ? 'Кунлик динамика' : 'Ойлик динамика'), tt('Аҳоли ва мутахассислардан келган жавоблар'), `<div class="d-legend"><span><i style="background:#08807F"></i>${T('Аҳоли')}</span><span><i style="background:#7B5EA7"></i>${T('Мутахассислар')}</span></div>${dLine(bk.keys.map(bk.label), [{ color: '#08807F', vals: sc }, { color: '#7B5EA7', vals: se }], { aria: tt('Динамика'), h: 360 })}`)}
+      <div class="d-col">
+        ${dCard(tt('Қатнашчилар таркиби'), '', dDonut([{ label: tt('Аҳоли'), v: lc.length, color: '#08807F' }, { label: tt('Мутахассислар'), v: le.length, color: '#7B5EA7' }], fmt(all.length)))}
+        ${dCard('', '', `<div class="d-gauges">${dGauge(covered / 14 * 100, tt('Ҳудуд қамрови'), '#2F9E44', covered + '/14')}${dGauge(rate, tt('Якунлаш улуши'), '#3D6590')}</div>`, 'd-plain')}
+      </div>
+    </div>
+    <div class="d-grid g-11">
+      ${dCard(tt('Ҳудудлар рейтинги'), dNote(all.length), dHbars(regItems.map(x => ({ label: x.label, v: x.v })), all.length, '#08807F', { raw: true }))}
+      ${dCard(tt('Ҳудудлар харитаси'), tt('Ранг қанча тўқ бўлса, жавоблар шунча кўп'), mapSVG(rc.slice(0, NOREG).map(v => v || undefined), { fmt: v => fmt(v) + ' ' + tt('жавоб'), noSmall: true }), 'd-map')}
+    </div>`;
+}
+function dCitizen(){
+  const l = dList('citizen'), n = l.length;
+  const c04 = dMean(l, 'c04'), c08 = dMean(l, 'c08');
+  const c10 = dOpt('citizen', 'c10', l), better = c10.n ? c10.items[0].v / c10.n * 100 : null, worse = c10.n ? c10.items[2].v / c10.n * 100 : null;
+  const prob = dOpt('citizen', 'c05', l, { sort: true, len: 34 }), freq = dOpt('citizen', 'c02', l), pri = dOpt('citizen', 'c09', l, { sort: true }), res = dOpt('citizen', 'c11', l, { sort: true }), safe = dOpt('citizen', 'c07', l), when = dOpt('citizen', 'c06', l);
+  const q04 = SURVEYS.citizen.find(q => q.id === 'c04'), ag04 = aggQ(q04, l);
+  return `<div class="d-kpis">
+      ${dKpi(tt('Аҳоли жавоблари'), fmt(n), dNote(n), 'cit', '#08807F')}
+      ${dKpi(tt('Йўл ҳолати баҳоси'), d2(c04) + ' / 5', T('1 — жуда ёмон, 5 — аъло'), 'star', '#E0A100')}
+      ${dKpi(tt('Таъмирдан қониқиш'), d2(c08) + ' / 5', T('таъмирлаш натижасидан'), 'ok', '#2F9E44')}
+      ${dKpi(tt('Охирги 12 ойда'), better == null ? '—' : Math.round(better) + '%', `${T('«яхшиланди» дейди')} · ${T('ёмонлашди')}: <b>${worse == null ? '—' : Math.round(worse) + '%'}</b>`, 'all', '#3D6590')}
+    </div>
+    <div class="d-grid g-21">
+      ${dCard(tt('Энг кўп безовта қиладиган муаммолар'), tt('Бир нечта жавоб танлаш мумкин') + ' · ' + dNote(prob.n), dHbars(prob.items, prob.n, '#D9480F', { multi: false }))}
+      ${dCard(tt('Йўллардан фойдаланиш'), dNote(freq.n), dDonut(freq.items.map((x, i) => ({ ...x, color: DPAL[i] })), fmt(freq.n), tt('ЖАВОБ')))}
+    </div>
+    <div class="d-grid g-111">
+      ${dCard(tt('Йўл ҳолати баҳоси'), dNote(ag04.n), dVbars(['1', '2', '3', '4', '5'], ag04.counts, ['#D9480F', '#F08C00', '#E0A100', '#74B816', '#2F9E44']))}
+      ${dCard(tt('12 ойдаги ўзгариш'), dNote(c10.n), dDonut(c10.items.map((x, i) => ({ ...x, color: ['#2F9E44', '#94A3B8', '#D9480F', '#E0A100'][i] })), better == null ? '—' : Math.round(better) + '%', tt('ЯХШИЛАНДИ')))}
+      ${dCard(tt('Нуқсонлар қачон кучаяди'), dNote(when.n), dHbars(when.items, when.n, '#3D6590'))}
+    </div>
+    <div class="d-grid g-11">
+      ${dCard(tt('Биринчи навбатдаги йўналиш'), dNote(pri.n), dHbars(pri.items, pri.n, '', { multi: true }))}
+      ${dCard(tt('Илмий тадқиқотдан кутилган фойда'), dNote(res.n), dHbars(res.items, res.n, '', { multi: true }))}
+    </div>
+    ${dCard(tt('Хавфсиз ҳаракатга халақит берадиган омиллар'), dNote(safe.n), dDonut(safe.items.map((x, i) => ({ ...x, color: DPAL[i] })), fmt(safe.n), tt('ЖАВОБ')), 'd-wide')}`;
+}
+function dExpert(){
+  const l = dList('expert'), n = l.length;
+  const e08 = dMean(l, 'e08'), exp = dOpt('expert', 'e03', l), senior = exp.n ? (exp.items[3].v + exp.items[4].v) / exp.n * 100 : null;
+  const prob = dOpt('expert', 'e05', l, { sort: true, len: 36 }), act = dOpt('expert', 'e02', l), norm = dOpt('expert', 'e09', l, { sort: true }), test = dOpt('expert', 'e12', l, { sort: true }), bar = dOpt('expert', 'e13', l, { sort: true }), lab = dOpt('expert', 'e10', l), cause = dOpt('expert', 'e06', l, { sort: true });
+  const top = prob.n && prob.items[0].v ? prob.items[0] : null;
+  return `<div class="d-kpis">
+      ${dKpi(tt('Мутахассис жавоблари'), fmt(n), dNote(n), 'exp', '#7B5EA7')}
+      ${dKpi(tt('Хом ашё истиқболи'), d2(e08) + ' / 5', T('маҳаллий хом ашё баҳоси'), 'star', '#E0A100')}
+      ${dKpi(tt('11+ йиллик тажриба'), senior == null ? '—' : Math.round(senior) + '%', T('тажрибали мутахассислар улуши'), 'ok', '#2F9E44')}
+      ${dKpi(tt('Энг долзарб муаммо'), top ? Math.min(100, Math.round(top.v / prob.n * 100)) + '%' : '—', top ? esc(top.label) : T('ҳали жавоб йўқ'), 'all', '#D9480F')}
+    </div>
+    <div class="d-grid g-21">
+      ${dCard(tt('Долзарб техник муаммолар'), tt('Бир нечта жавоб танлаш мумкин') + ' · ' + dNote(prob.n), dHbars(prob.items, prob.n, '#7B5EA7'))}
+      ${dCard(tt('Фаолият йўналиши'), dNote(act.n), dDonut(act.items.map((x, i) => ({ ...x, color: DPAL[i] })), fmt(act.n), tt('ЖАВОБ')))}
+    </div>
+    <div class="d-grid g-111">
+      ${dCard(tt('Иш тажрибаси'), dNote(exp.n), dVbars(['≤3', '3–5', '6–10', '11–20', '20+', '—'], exp.items.map(x => x.v), ['#B9A5DA', '#9C84CC', '#7B5EA7', '#5F4690', '#45306E', '#94A3B8']))}
+      ${dCard(tt('Эрта нуқсонлар сабаби'), dNote(cause.n), dHbars(cause.items, cause.n, '#D9480F'))}
+      ${dCard(tt('Лабораториядаги асосий чеклов'), dNote(lab.n), dDonut(lab.items.map((x, i) => ({ ...x, color: DPAL[i] })), fmt(lab.n), tt('ЖАВОБ')))}
+    </div>
+    <div class="d-grid g-111">
+      ${dCard(tt('Меъёрий ҳужжатлар устуворлиги'), dNote(norm.n), dHbars(norm.items, norm.n, '', { multi: true }))}
+      ${dCard(tt('Тажриба участкасида синаш'), dNote(test.n), dHbars(test.items, test.n, '', { multi: true }))}
+      ${dCard(tt('Инновациядаги асосий тўсиқ'), dNote(bar.n), dHbars(bar.items, bar.n, '', { multi: true }))}
+    </div>`;
+}
+function dReportsTab(){
+  const l = dReports(), n = l.length, by = k => l.filter(r => r.status === k).length;
+  const cats = RP_CATS.map((c, i) => ({ label: tt(c), v: l.filter(r => r.category === c).length, color: DPAL[i] })).sort((a, b) => b.v - a.v);
+  const rc = new Array(NOREG).fill(0); l.forEach(r => { if (r.region != null && r.region < NOREG) rc[r.region]++; });
+  const regs = REGIONS.map((r, i) => ({ label: dShort(r, 28), v: rc[i] })).filter(x => x.v).sort((a, b) => b.v - a.v);
+  const photos = l.filter(r => (r.photos || []).length).length, geo = l.filter(r => r.lat != null).length;
+  return `<div class="d-kpis">
+      ${dKpi(tt('Жами хабарлар'), fmt(n), T('«Муаммо хабари» бўлимидан'), 'rep', '#D9480F', '', by('new') ? ['+' + by('new') + ' ' + tt('янги'), '#D9480F'] : null)}
+      ${dKpi(tt('Ҳал қилинди'), n ? Math.round(by('resolved') / n * 100) + '%' : '—', `${fmt(by('resolved'))} ${T('та хабар')}`, 'ok', '#2F9E44')}
+      ${dKpi(tt('Расм билан'), fmt(photos), `${T('харитада белгиланган')}: <b>${fmt(geo)}</b>`, 'map', '#3D6590')}
+      ${dKpi(tt('Кўриб чиқилмоқда'), fmt(by('progress')), `${T('рад этилди')}: <b>${fmt(by('rejected'))}</b>`, 'all', '#E0A100')}
+    </div>
+    <div class="d-grid g-111">
+      ${dCard(tt('Хабарлар ҳолати'), 'n = ' + fmt(n), dDonut(RP_STATUS.map(([k, lbl], i) => ({ label: tt(lbl), v: by(k), color: ['#3D6590', '#E0A100', '#2F9E44', '#D9480F'][i] })), fmt(n), tt('ХАБАР')))}
+      ${dCard(tt('Муаммо турлари'), 'n = ' + fmt(n), dHbars(cats, n, '', { raw: true }))}
+      ${dCard(tt('Ҳудудлар бўйича'), 'n = ' + fmt(n), dHbars(regs, n, '#D9480F', { raw: true }))}
+    </div>`;
+}
+function dashHTML(o = {}){
+  const f = S.adm, tab = o.tab || f.dTab;
+  const body = { general: dGeneral, citizen: dCitizen, expert: dExpert, reports: dReportsTab }[tab]();
+  if (o.bare) return body;
+  return `<div class="dsh">
+    <div class="d-hero"><div><h1>${T('Хуш келибсиз')}, Admin!</h1><p>${T('Сўровнома бўйича жонли статистика')} · ${esc(dPeriodLabel())}</p></div>
+      <div class="d-hero-r"><div class="d-pills" role="tablist">${DPERIODS.map(([k, l]) => `<button role="tab" data-act="admSet" data-k="dPeriod" data-v="${k}" aria-selected="${f.dPeriod === k}">${k === 'range' ? '<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>' : ''}${T(l)}</button>`).join('')}</div>
+      <button class="d-pdf" data-act="xfile" data-v="pdf" ${S.xBusy || !completed().length ? 'disabled' : ''}><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 3v12m0 0l-4-4m4 4l4-4M5 21h14"/></svg>${T(S.xBusy ? 'Тайёрланмоқда…' : 'PDF ҳисобот')}</button></div></div>
+    ${f.dPeriod === 'range' ? `<div class="card d-range"><div class="field"><label for="d-from">${T('Санадан')}</label><input type="date" id="d-from" data-set="dFrom" value="${esc(f.dFrom)}"></div><div class="field"><label for="d-to">${T('Санагача')}</label><input type="date" id="d-to" data-set="dTo" value="${esc(f.dTo)}"></div></div>` : ''}
+    <div class="d-tabs" role="tablist">${DTABS.map(([k, l]) => `<button role="tab" data-act="admSet" data-k="dTab" data-v="${k}" aria-selected="${tab === k}">${T(l)}</button>`).join('')}</div>
+    <div class="card d-region"><label for="d-region">${T('Ҳудуд')}</label><select id="d-region" data-set="dRegion"><option value="all">${T('Барча ҳудудлар')}</option>${REGIONS.map((r, i) => `<option value="${i}" ${f.dRegion === String(i) ? 'selected' : ''}>${T(r)}</option>`).join('')}<option value="none" ${f.dRegion === 'none' ? 'selected' : ''}>${T('Ҳудуд кўрсатилмаган')}</option></select></div>
+    ${S.xErr ? `<div class="notice bad"><div>${esc(S.xErr)}</div></div>` : ''}
+    ${body}</div>`;
+}
+
+/* --- Infografik PDF --- */
+function dInlineSvg(root){
+  root.querySelectorAll('svg').forEach(svg => {
+    const r = svg.getBoundingClientRect(); if (!svg.getAttribute('width')){ svg.setAttribute('width', Math.round(r.width)); svg.setAttribute('height', Math.round(r.height)); }
+    svg.setAttribute('xmlns', 'http://www.w3.org/2000/svg');
+    svg.querySelectorAll('*').forEach(el => { const cs = getComputedStyle(el);
+      ['fill', 'stroke'].forEach(p => { const a = el.getAttribute(p); if (a && a.startsWith('url(')) return; const v = cs[p]; if (v && v !== 'none' && (!a || /var\(|currentColor/.test(a) || el.style[p])) el.setAttribute(p, v); });
+      if (el.tagName === 'text'){ el.setAttribute('font-family', 'Noto Sans, Arial, sans-serif'); el.setAttribute('fill', cs.fill); }
+      el.removeAttribute('style'); });
+    svg.querySelectorAll('path.rg').forEach(p => { if ((p.getAttribute('fill') || '').startsWith('url(')) p.setAttribute('fill', '#E4EAE9'); });
+  });
+}
+async function exportInfographicOld(){
+  await Promise.all([loadLib('jspdf'), loadLib('h2c')]); await document.fonts.ready;
+  const box = document.createElement('div'); box.className = 'ig-root'; document.body.appendChild(box);
+  const page = (title, sub, html) => `<div class="ig-page"><div class="ig-top"><img src="emblem.png" alt=""><div><b>YO‘L ILMI</b><span>${T('Автомобил йўллари илмий-тадқиқот институти')}</span></div><em>${esc(dPeriodLabel())}</em></div>
+    <div class="ig-hero"><h1>${esc(title)}</h1><p>${esc(sub)}</p></div><div class="dsh">${html}</div></div>`;
+  const tabs = [['general', 'Умумий кўриниш', 'Асосий кўрсаткичлар, динамика ва ҳудудлар'], ['citizen', 'Аҳоли сўрови', 'Йўллар ҳолати ва фойдаланувчи эҳтиёжлари'], ['expert', 'Мутахассислар сўрови', 'Меъёрий-техник муаммолар ва илмий эҳтиёжлар']];
+  if (dReports().length) tabs.push(['reports', 'Муаммо хабарлари', 'Фуқаролар юборган ихтиёрий хабарлар']);
+  box.innerHTML = tabs.map(([k, t, s]) => page(tt(t), tt(s), dashHTML({ tab: k, bare: true }))).join('') +
+    `<div class="ig-page ig-last"><div class="ig-top"><img src="emblem.png" alt=""><div><b>YO‘L ILMI</b><span>${T('Автомобил йўллари илмий-тадқиқот институти')}</span></div><em>${esc(dPeriodLabel())}</em></div><div class="ig-hero"><h1>${T('Методика ва чекловлар')}</h1><p>${T('Ҳисобот')} ${esc(dmy(todayBucket()))} ${T('ҳолатига тузилган')}</p></div><p class="ig-p">${esc(methodText())}</p></div>`;
+  try {
+    await Promise.all([...box.querySelectorAll('img')].map(im => im.complete ? 0 : new Promise(r => { im.onload = im.onerror = r; })));
+    dInlineSvg(box);
+    const pdf = new window.jspdf.jsPDF({ unit: 'mm', format: 'a4' });
+    const pages = [...box.querySelectorAll('.ig-page')];
+    for (let i = 0; i < pages.length; i++){
+      const c = await html2canvas(pages[i], { scale: 2, backgroundColor: '#F4F7F7', logging: false, windowWidth: 1100 });
+      const ratio = c.height / c.width; let w = 210, h = 210 * ratio;
+      if (h > 297){ h = 297; w = 297 / ratio; }
+      if (i) pdf.addPage();
+      pdf.setFillColor(244, 247, 247); pdf.rect(0, 0, 210, 297, 'F');
+      pdf.addImage(c.toDataURL('image/jpeg', 0.9), 'JPEG', (210 - w) / 2, 0, w, h);
+      pdf.setFontSize(8); pdf.setTextColor(120); pdf.text("YO'L ILMI  -  " + (i + 1) + ' / ' + pages.length, 200, 292, { align: 'right' });
+    }
+    downloadBlob(pdf.output('blob'), fileBase() + '-infografika.pdf');
+  } finally { box.remove(); }
+}
+
+/* ===== Infografik komponentlar ===== */
+const QUAD = {
+  pri: { t: 'Устувор', d: 'Кенг тарқалган ва жиддий — биринчи навбатда', c: '#E03131', bg: '#FFE3E3', ico: '<path d="M12 3l9 16H3z"/><path d="M12 10v4M12 17h.01"/>' },
+  ser: { t: 'Жиддий, лекин тор', d: 'Кам, лекин оғир муаммолар — нуқтали ечим', c: '#F08C00', bg: '#FFF0DB', ico: '<circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/>' },
+  wid: { t: 'Кенг, лекин енгилроқ', d: 'Кўпчилик сезади, жиддийлиги ўртача', c: '#1C7ED6', bg: '#E1EFFC', ico: '<circle cx="9" cy="9" r="3"/><circle cx="16" cy="10" r="2.5"/><path d="M3 19c.8-3 3-4.5 6-4.5s5.2 1.5 6 4.5M14 15c2.6 0 4.6 1.3 5.5 4"/>' },
+  obs: { t: 'Кузатувда', d: 'Ҳозирча кам ва енгил — мониторинг', c: '#2F9E44', bg: '#E3F6E7', ico: '<path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>' }
+};
+const igSvg = (path, size = 22, sw = 1.9) => `<svg viewBox="0 0 24 24" width="${size}" height="${size}" fill="none" stroke="currentColor" stroke-width="${sw}" stroke-linecap="round" stroke-linejoin="round">${path}</svg>`;
+/* Strelkali lenta: har bir qator — yorliq + o'q shaklidagi ustun */
+function igRibbons(items, total, o = {}){
+  if (!total) return `<p class="muted d-empty">${T('Ҳали жавоб йўқ.')}</p>`;
+  const max = Math.max(1, ...items.map(x => x.v));
+  return `<div class="ig-rbs">${items.map((it, i) => { const p = Math.min(100, Math.round(it.v / total * 100)), w = 150 + it.v / max * 430, c = it.color || DPAL[i % DPAL.length];
+    return `<div class="ig-rb">${o.num !== false ? `<span class="ig-num" style="background:${c}">${it.n || i + 1}</span>` : ''}<div class="ig-rbm"><span class="ig-rbl">${esc(it.label)}${it.note ? ` <em>${esc(it.note)}</em>` : ''}</span>
+      <div class="ig-arw"><span class="ig-arb" style="width:calc(${(w / 600 * 82).toFixed(1)}% );background:${c};border-left-color:${c}"><b>${o.raw ? fmt(it.v) : p + '%'}</b><i style="border-left-color:${c}"></i></span>${o.raw || o.noCount ? '' : `<em>${fmt(it.v)}</em>`}</div></div></div>`; }).join('')}</div>`;
+}
+/* Raqamli vaqt chizig'i (timeline pointers) */
+function igTimeline(points){
+  return `<div class="ig-tl">${points.map((p, i) => { const c = DPAL[i % DPAL.length];
+    return `<div class="ig-tlp"><span class="ig-tlc" style="border-color:${c};color:${c}">${i + 1}</span><span class="ig-tlk" style="background:${c}"></span><b style="color:${c}">${esc(p.t)}</b><span>${p.s}</span></div>`; }).join('')}</div>`;
+}
+/* 100% ustunli diagramma */
+function igStack(heads, rows, labels, colors){
+  const W = 760, H = 290, L = 40, B = 34, Tp = 10, n = heads.length, gap = Math.min(70, (W - L - 10) / n * 0.35), bw = (W - L - 10) / n - gap;
+  let g = '';
+  [0, 25, 50, 75, 100].forEach(v => { const y = Tp + (H - Tp - B) * (1 - v / 100); g += `<line x1="${L}" x2="${W - 6}" y1="${y}" y2="${y}" stroke="${D_GRID}"/><text x="${L - 8}" y="${y + 4}" text-anchor="end" font-size="11" fill="${D_TXT}">${v}%</text>`; });
+  heads.forEach((h, i) => { const x = L + gap / 2 + i * (bw + gap); let acc = 0; const tot = rows[i].n || 0;
+    rows[i].counts.forEach((c, k) => { if (!tot || !c) return; const p = c / tot * 100, y0 = Tp + (H - Tp - B) * (1 - (acc + p) / 100), hh = (H - Tp - B) * p / 100;
+      g += `<rect x="${x.toFixed(1)}" y="${y0.toFixed(1)}" width="${bw.toFixed(1)}" height="${hh.toFixed(1)}" fill="${colors[k % colors.length]}"><title>${esc(labels[k])}: ${Math.round(p)}%</title></rect>${hh > 16 && bw > 34 ? `<text x="${(x + bw / 2).toFixed(1)}" y="${(y0 + hh / 2 + 4).toFixed(1)}" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">${Math.round(p)}%</text>` : ''}`; acc += p; });
+    g += `<text x="${(x + bw / 2).toFixed(1)}" y="${H - 12}" text-anchor="middle" font-size="12" fill="${D_TXT}">${esc(h)}</text>`; });
+  return `<svg class="d-line" viewBox="0 0 ${W} ${H}" aria-hidden="true">${g}</svg>`;
+}
+const igLegend = (labels, colors) => `<div class="ig-leg">${labels.map((l, i) => `<span><i style="background:${colors[i % colors.length]}"></i>${esc(l)}</span>`).join('')}</div>`;
+const igHead = (eyebrow, title, sub, right = '') => `<div class="ig-head"><div><div class="eyebrow">${T(eyebrow)}</div><h1>${T(title)}</h1>${sub ? `<p>${T(sub)}</p>` : ''}</div>${right}</div>`;
+
+/* ===== Muammolar matritsasi (infografik) ===== */
+function matrixQuad(p, mx, my){ return p.x >= mx ? (p.y >= my ? 'pri' : 'wid') : (p.y >= my ? 'ser' : 'obs'); }
+function matrixParts(){
+  const d = matrixData(); const mx = d.length ? d.map(p => p.x).sort((a, b) => a - b)[Math.floor(d.length / 2)] : 50, my = 2;
+  d.forEach((p, k) => { p.k = k + 1; p.q = matrixQuad(p, mx, my); });
+  return { d, mx, my };
+}
+function matrixScatter(d, mx, my, hide){
+  const W = 760, H = 440, L = 54, R = 16, Tp = 16, B = 48, pw = W - L - R, ph = H - Tp - B;
+  const xMax = Math.max(50, ...d.map(p => Math.ceil(p.x / 10) * 10)), X = v => L + v / xMax * pw, Y = v => Tp + ph - v / 4 * ph;
+  let g = `<rect x="${X(mx)}" y="${Tp}" width="${X(xMax) - X(mx)}" height="${Y(my) - Tp}" fill="${QUAD.pri.bg}"/><rect x="${L}" y="${Tp}" width="${X(mx) - L}" height="${Y(my) - Tp}" fill="${QUAD.ser.bg}"/><rect x="${X(mx)}" y="${Y(my)}" width="${X(xMax) - X(mx)}" height="${Tp + ph - Y(my)}" fill="${QUAD.wid.bg}"/><rect x="${L}" y="${Y(my)}" width="${X(mx) - L}" height="${Tp + ph - Y(my)}" fill="${QUAD.obs.bg}"/>`;
+  for (let k = 0; k <= 4; k++) g += `<line x1="${L}" x2="${W - R}" y1="${Y(k)}" y2="${Y(k)}" stroke="rgba(0,0,0,.06)"/><text x="${L - 8}" y="${Y(k) + 4}" text-anchor="end" font-size="11" fill="${D_TXT}">${k}</text>`;
+  for (let v = 0; v <= xMax; v += 10) g += `<text x="${X(v)}" y="${H - B + 18}" text-anchor="middle" font-size="11" fill="${D_TXT}">${v}%</text>`;
+  g += `<line x1="${X(mx)}" x2="${X(mx)}" y1="${Tp}" y2="${Tp + ph}" stroke="#56636B" stroke-dasharray="5 5"/><line x1="${L}" x2="${W - R}" y1="${Y(my)}" y2="${Y(my)}" stroke="#56636B" stroke-dasharray="5 5"/>`;
+  [['pri', W - R - 8, Tp + 18, 'end'], ['ser', L + 8, Tp + 18, 'start'], ['wid', W - R - 8, Tp + ph - 10, 'end'], ['obs', L + 8, Tp + ph - 10, 'start']].forEach(([k, x, y, a]) => g += `<text x="${x}" y="${y}" text-anchor="${a}" font-size="12" font-weight="800" letter-spacing=".6" fill="${QUAD[k].c}">${esc(tt(QUAD[k].t).toUpperCase())}</text>`);
+  g += `<text x="${L + pw / 2}" y="${H - 8}" text-anchor="middle" font-size="12" fill="${D_TXT}">${T('Кенг тарқалганлик: муаммони танлаганлар улуши')}</text><text x="14" y="${Tp + ph / 2}" text-anchor="middle" font-size="12" fill="${D_TXT}" transform="rotate(-90 14 ${Tp + ph / 2})">${T('Жиддийлик: 5 − йўл баҳоси')}</text>`;
+  d.forEach(p => { const c = QUAD[p.q].c, small = p.n < MIN_N && hide; g += `<g><title>${esc(p.label)}: ${Math.round(p.x)}%, ${p.y.toFixed(2)} (n=${p.n})</title><circle cx="${X(p.x)}" cy="${Y(p.y)}" r="15" fill="${small ? '#fff' : c}" stroke="#fff" stroke-width="3"/><circle cx="${X(p.x)}" cy="${Y(p.y)}" r="15" fill="none" stroke="${c}" stroke-width="2"/><text x="${X(p.x)}" y="${Y(p.y) + 5}" text-anchor="middle" font-size="13" font-weight="800" fill="${small ? c : '#fff'}">${p.k}</text></g>`; });
+  return `<svg class="d-line" viewBox="0 0 ${W} ${H}" role="img" aria-label="${T('Муаммолар матрицаси')}">${g}</svg>`;
+}
+const quadCards = d => `<div class="ig-quads">${['pri', 'ser', 'wid', 'obs'].map(k => { const Qd = QUAD[k], items = d.filter(p => p.q === k);
+  return `<div class="ig-quad" style="--qc:${Qd.c};--qb:${Qd.bg}"><div class="ig-qh"><span class="ig-qi">${igSvg(Qd.ico, 22)}</span><div><b>${T(Qd.t)}</b><small>${T(Qd.d)}</small></div><span class="ig-qn">${items.length}</span></div>
+    ${items.length ? `<ul>${items.map(p => `<li><span>${p.k}</span>${esc(p.label)}<em>${Math.round(p.x)}%</em></li>`).join('')}</ul>` : `<p>${T('Бу соҳада муаммо йўқ')}</p>`}</div>`; }).join('')}</div>`;
+function admMatrix(){
+  const hide = S.adm.hideSmall, { d, mx, my } = matrixParts();
+  const ex = completed('expert'), eq = findQ('e05'), ea = ex.filter(r => answered(r.answers && r.answers.e05));
+  const erank = eq.options.map((o, i) => ({ label: dShort(o, 60), v: ea.filter(r => r.answers.e05.includes(i)).length })).sort((a, b) => b.v - a.v);
+  const order = d.slice().sort((a, b) => (['pri', 'ser', 'wid', 'obs'].indexOf(a.q) - ['pri', 'ser', 'wid', 'obs'].indexOf(b.q)) || b.x - a.x);
+  return `${igHead('ТЗ: асосий натижа', 'Муаммолар матрицаси', 'Аҳоли кўрсатган ҳар бир муаммо икки ўлчовда: қанча киши белгилагани ва шу одамлар йўлни қанчалик ёмон баҳолагани.', `<label class="check"><input type="checkbox" id="mx-hide" data-set="hideSmall" ${hide ? 'checked' : ''}><span>${T('n<10 ни ажратиш')}</span></label>`)}
+    ${!d.length ? `<div class="card empty-state"><h3>${T('Ҳали жавоб йўқ')}</h3></div>` : `${quadCards(d)}
+    <div class="d-grid g-21">${dCard(tt('Матрица'), tt('Доира рақами — муаммо рақами. Ранги — у тушган соҳа.'), matrixScatter(d, mx, my, hide))}
+      ${dCard(tt('Муаммолар рейтинги'), tt('Танлаганлар улуши, соҳа ранги билан'), igRibbons(order.map(p => ({ n: p.k, label: p.label, v: Math.round(p.x), note: '· ' + tt('жиддийлик') + ' ' + p.y.toFixed(1).replace('.', ',') + (p.n < MIN_N ? ' · n=' + p.n : ''), color: QUAD[p.q].c })), 100, { noCount: true }))}</div>`}
+    ${dCard(tt('Мутахассислар: долзарб техник муаммолар'), ea.length ? dNote(ea.length) : '', igRibbons(erank.map((x, i) => ({ ...x, color: ['#5F3DC4', '#7048E8', '#845EF7', '#9775FA', '#B197FC', '#C5B3FD', '#D0BFFF', '#E5DBFF'][i] })), ea.length))}`;
+}
+
+/* ===== Hududlar (infografik) ===== */
+function admRegions(){
+  const hide = S.adm.hideSmall, lc = completed('citizen'), le = completed('expert');
+  const rc = regionCounts(lc), re = regionCounts(le), sc = hide ? suppress(rc) : rc, se = hide ? suppress(re) : re;
+  const m4 = regionMean(lc, 'c04'), m8 = regionMean(lc, 'c08'), e8 = regionMean(le, 'e08');
+  const cov = a => a.slice(0, NOREG).filter(v => v > 0).length, big = a => a.slice(0, NOREG).filter(v => v >= MIN_N).length;
+  const max = Math.max(1, ...rc.slice(0, NOREG).map((v, i) => v + re[i]));
+  const mval = x => (!x.n || (hide && x.n < MIN_N)) ? null : x.mean;
+  const cnt = v => v == null ? '&lt;10' : fmt(v);
+  const stars = v => v == null ? `<span class="ig-na">—</span>` : `<span class="ig-stars">${[1, 2, 3, 4, 5].map(k => `<i class="${v >= k - 0.25 ? 'on' : v >= k - 0.75 ? 'half' : ''}"></i>`).join('')}<b>${v.toFixed(1).replace('.', ',')}</b></span>`;
+  const tiles = REGIONS.map((r, i) => ({ i, r, tot: rc[i] + re[i] })).sort((a, b) => b.tot - a.tot);
+  const tone = t => !t ? '#94A3B8' : MAP_PAL[Math.min(MAP_PAL.length - 1, 1 + Math.round(t / max * (MAP_PAL.length - 2)))];
+  return `${igHead('Ҳудудий кесим', 'Ҳудудлар', '14 ҳудуд бўйича қатнашиш ва асосий баҳолар.', `<label class="check"><input type="checkbox" id="r-hide" data-set="hideSmall" ${hide ? 'checked' : ''}><span>${T('n<10 ни яшириш')}</span></label>`)}
+    <div class="card d-card"><div class="d-gauges ig-g4">${dGauge(cov(rc) / 14 * 100, tt('Аҳоли қамрови'), '#08807F', cov(rc) + '/14')}${dGauge(cov(re) / 14 * 100, tt('Мутахассис қамрови'), '#7B5EA7', cov(re) + '/14')}${dGauge(big(rc) / 14 * 100, tt('n≥10 (аҳоли)'), '#2F9E44', big(rc) + '/14')}${dGauge(big(re) / 14 * 100, tt('n≥10 (мутахассис)'), '#E0A100', big(re) + '/14')}</div></div>
+    <div class="d-grid g-11">${dCard(tt('Қатнашиш харитаси'), tt('Аҳоли ва мутахассислар жами'), mapSVG(rc.slice(0, NOREG).map((v, i) => (v + re[i]) || undefined), { fmt: v => fmt(v) + ' ' + tt('жавоб'), noSmall: true }), 'd-map')}
+      ${dCard(tt('Энг фаол ҳудудлар'), tt('Жами жавоблар бўйича'), igRibbons(tiles.filter(t => t.tot).slice(0, 8).map(t => ({ label: tt(t.r), v: t.tot, color: '#08807F' })), lc.length + le.length, { raw: true }))}</div>
+    <div class="ig-tiles">${tiles.map(({ i, r, tot }) => `<article class="ig-tile" style="--tc:${tone(tot)}"><header><span>${T(r)}</span><b>${fmt(tot)}</b></header>
+      <div class="ig-trow"><span>${igSvg(dIco.cit, 16)} ${T('Аҳоли')}</span><b>${cnt(sc[i])}</b></div><div class="ig-trow"><span>${igSvg(dIco.exp, 16)} ${T('Мутахассислар')}</span><b>${cnt(se[i])}</b></div>
+      <div class="ig-trow"><span>${T('Йўл ҳолати')}</span>${stars(mval(m4[i]))}</div><div class="ig-trow"><span>${T('Таъмирдан қониқиш')}</span>${stars(mval(m8[i]))}</div><div class="ig-trow"><span>${T('Хом ашё истиқболи')}</span>${stars(mval(e8[i]))}</div></article>`).join('')}</div>
+    <p class="muted" style="font-size:13px">${T('Баҳолар 1–5 шкалада ўртача қиймат. Яширилганда «<10» ва ўртачалар n<10 бўлган ҳудудларда кўрсатилмайди.')} ${T('Ҳудуди кўрсатилмаган')}: ${T('аҳоли')} ${cnt(sc[NOREG])}, ${T('мутахассислар')} ${cnt(se[NOREG])}.</p>`;
+}
+
+/* ===== Vaqt bo'yicha o'zgarish (infografik) ===== */
+function admTrend(){
+  const f = S.adm, aud = f.trAud, list = completed(aud);
+  const Q = SURVEYS[aud].filter(q => q.type !== 'text');
+  if (!Q.find(q => q.id === f.trQ)) f.trQ = Q.find(q => q.type === 'scale').id;
+  const q = findQ(f.trQ), labels = optLabels(q).map(l => dShort(l, 40));
+  const key = r => f.trBy === 'version' ? 'v' + (r.version || '1.0') : (r.date_bucket || '').slice(0, 7);
+  const periods = [...new Set(list.map(key))].sort();
+  const per = periods.map(pk => { const sub = list.filter(r => key(r) === pk); return { pk, ag: aggQ(q, sub) }; });
+  const MON = ['Ян','Фев','Мар','Апр','Май','Июн','Июл','Авг','Сен','Окт','Ноя','Дек'];
+  const head = per.map(x => f.trBy === 'version' ? x.pk : tt(MON[+x.pk.slice(5, 7) - 1]) + ' ' + x.pk.slice(0, 4));
+  const colors = q.type === 'scale' ? ['#D9480F', '#F08C00', '#E0A100', '#74B816', '#2F9E44'] : DPAL;
+  const top = x => { if (!x.ag.n) return '—'; let bi = 0; x.ag.counts.forEach((c, i) => { if (c > x.ag.counts[bi]) bi = i; }); return esc(labels[bi]) + ' · ' + Math.round(x.ag.counts[bi] / x.ag.n * 100) + '%'; };
+  const pts = per.map((x, i) => ({ t: head[i], s: `n = <b>${fmt(x.ag.n)}</b><br>${q.type === 'scale' ? T('ўртача') + ': <b>' + (x.ag.mean != null ? x.ag.mean.toFixed(2).replace('.', ',') : '—') + '</b> / 5' : T('кўпчилик') + ': ' + top(x)}` }));
+  return `${igHead('Динамика', 'Вақт бўйича ўзгариш', 'Сўров бир неча марта ўтказилса, натижалар даврлар бўйича солиштирилади.', audSeg('trAud', aud))}
+    <div class="card filters sel-row"><div class="field"><label for="tr-q">${T('Савол')}</label><select id="tr-q" data-set="trQ">${Q.map(x => `<option value="${x.id}" ${x.id === f.trQ ? 'selected' : ''}>${(aud === 'citizen' ? 'A' : 'M') + '-' + pad(SURVEYS[aud].indexOf(x) + 1)} · ${T(qText(x))}</option>`).join('')}</select></div>
+      <div class="field" style="flex:0 0 auto;min-width:0"><span class="lbl">${T('Гуруҳлаш')}</span><div class="tabs" role="tablist"><button role="tab" data-act="admSet" data-k="trBy" data-v="month" aria-selected="${f.trBy === 'month'}">${T('Ойлар')}</button><button role="tab" data-act="admSet" data-k="trBy" data-v="version" aria-selected="${f.trBy === 'version'}">${T('Сўров версиялари')}</button></div></div></div>
+    ${!per.length ? `<div class="card empty-state"><h3>${T('Ҳали жавоб йўқ')}</h3></div>` : `
+    ${dCard(tt('Даврлар'), T(qText(q)), igTimeline(pts))}
+    ${dCard(tt('Жавоблар таркиби'), tt('Ҳар бир устун — шу даврдаги жавоб берганларга нисбатан 100%'), igLegend(labels, colors) + igStack(head, per.map(x => x.ag), labels, colors))}
+    ${q.type === 'scale' ? dCard(tt('Ўртача баҳо'), tt('1–5 шкала, даврлар бўйича'), dLine(head, [{ color: '#08807F', vals: per.map(x => x.ag.mean != null ? +x.ag.mean.toFixed(2) : 0) }], { h: 240 })) : dCard(tt('Жавоблар сони'), tt('Ҳар бир даврда'), `<div style="max-width:720px">${dVbars(head, per.map(x => x.ag.n), DPAL)}</div>`)}
+    <details class="card ig-det"><summary>${T('Жадвал кўриниши')}</summary><div class="tbl-wrap"><table class="heat"><thead><tr><th>${T('Вариант')}</th>${head.map(h => `<th class="n">${esc(h)}</th>`).join('')}</tr></thead><tbody>
+      <tr><td class="muted">n</td>${per.map(x => `<td class="n">${fmt(x.ag.n)}</td>`).join('')}</tr>
+      ${labels.map((l, k) => `<tr><td>${esc(l)}</td>${per.map(x => { const pc = x.ag.n ? x.ag.counts[k] / x.ag.n * 100 : 0; return `<td class="h" style="background:color-mix(in srgb, var(--sign) ${Math.round(pc * 0.6)}%, transparent)">${Math.round(pc)}%<small>${x.ag.counts[k]}</small></td>`; }).join('')}</tr>`).join('')}
+    </tbody></table></div></details>`}`;
+}
+
+/* ===== Barcha javoblar (anketa kartalari) ===== */
+function igAnswer(q, a){
+  if (!answered(a)) return `<span class="ig-na">${T('жавоб берилмаган')}</span>`;
+  if (q.type === 'scale') return `<span class="ig-dots">${[1, 2, 3, 4, 5].map(k => `<i class="${k <= a ? 'on' : ''}" style="--dc:${['#D9480F', '#F08C00', '#E0A100', '#74B816', '#2F9E44'][a - 1]}"></i>`).join('')}<b>${a} / 5</b></span>`;
+  if (q.type === 'multi') return `<span class="ig-pills">${a.map(i => `<span>${esc(tt(q.options[i] || String(i)))}</span>`).join('')}</span>`;
+  return `<b>${esc(ansPlain(q, a))}</b>`;
+}
+function admResponses(){
+  const f = S.adm, aud = f.rAud || 'citizen', per = 20, color = aud === 'citizen' ? '#08807F' : '#7B5EA7';
+  const order = sortedResp(aud), total = order.length, numOf = new Map(order.map((r, i) => [r.id, total - i]));
+  const Q = SURVEYS[aud];
+  let list = order;
+  if (f.rSearch){ const q0 = f.rSearch.toLowerCase(); list = list.filter(r => Q.some(q => ansPlain(q, r.answers && r.answers[q.id]).toLowerCase().includes(q0)) || regionName(r.region).toLowerCase().includes(q0) || chanLabel(r).toLowerCase().includes(q0)); }
+  const pages = Math.max(1, Math.ceil(list.length / per)), page = Math.min(f.rPage || 0, pages - 1);
+  const slice = list.slice(page * per, page * per + per);
+  const pager = pages > 1 ? `<div class="pager"><button class="btn btn-ghost btn-sm" data-act="rpage" data-v="${page - 1}" ${page === 0 ? 'disabled' : ''}>${T('Олдинги')}</button><span class="muted num">${page + 1} / ${pages}</span><button class="btn btn-ghost btn-sm" data-act="rpage" data-v="${page + 1}" ${page >= pages - 1 ? 'disabled' : ''}>${T('Кейинги')}</button></div>` : '';
+  return `${igHead('Ҳар бир анкета саволлари билан', 'Барча жавоблар', '', audSeg('rAud', aud))}
+    <div class="card filters"><div class="field"><label for="r-search">${T('Қидириш: жавоб матни, ҳудуд ёки канал')}</label><input type="text" id="r-search" data-rsearch="1" value="${esc(f.rSearch || '')}"></div>
+      <span class="muted">${T('Топилди')}: <b class="num">${fmt(list.length)}</b> / ${fmt(total)}</span></div>
+    ${!slice.length ? `<div class="card empty-state"><h3>${T('Жавоблар йўқ')}</h3><p>${T('Респондентлар сўровни тўлдирганда ҳар бир анкета шу ерда саволлари билан кўринади.')}</p></div>` :
+    slice.map(r => { const txt = Q.filter(q => q.type === 'text'), rest = Q.filter(q => q.type !== 'text');
+      return `<article class="card ig-resp" style="--rc:${color}"><header><span class="ig-rno">№ ${numOf.get(r.id)}</span>
+        <span class="ig-chip">${igSvg('<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/>', 15)} ${dmy(r.date_bucket)}</span><span class="ig-chip">${igSvg(dIco.rep, 15)} ${esc(regionName(r.region))}</span><span class="ig-chip">${igSvg('<path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/>', 15)} ${esc(chanLabel(r))}</span>${r.text_pii_masked ? `<span class="tag warn">${T('Шахсий маълумот яширилган')}</span>` : ''}</header>
+        <div class="ig-qa">${rest.map(q => { const qi = Q.indexOf(q); return `<div class="ig-qt"><span class="ig-qno">${pad(qi + 1)}</span><div><small>${T(qText(q))}</small>${igAnswer(q, r.answers && r.answers[q.id])}</div></div>`; }).join('')}</div>
+        ${txt.map(q => { const a = r.answers && r.answers[q.id]; return a ? `<blockquote class="ig-quote"><small>${pad(Q.indexOf(q) + 1)} · ${T(qText(q))}</small>«${esc(a)}»</blockquote>` : ''; }).join('')}</article>`; }).join('')}
+    ${pager}`;
+}
+
+/* ===== 16:9 infografik PDF ===== */
+function igSlides(){
+  const all = dList(), lc = all.filter(r => r.audience === 'citizen'), le = all.filter(r => r.audience === 'expert'), reps = dReports();
+  const rc = regionCounts(all), covered = rc.slice(0, NOREG).filter(Boolean).length;
+  const bk = dBuckets(all), sc = dSeries(lc, bk), se = dSeries(le, bk);
+  const regItems = REGIONS.map((r, i) => ({ label: tt(r), v: rc[i] })).filter(x => x.v).sort((a, b) => b.v - a.v);
+  const c = dCard;
+  const kpi = (ico, color, v, l) => `<div class="ig-bk" style="--kc:${color}"><span>${igSvg(dIco[ico], 34, 1.7)}</span><b>${esc(v)}</b><small>${esc(l)}</small></div>`;
+  const slides = [];
+  slides.push(['cover', '', `<div class="ig-cover"><div class="ig-cl"><img src="emblem.png" alt=""><div class="eyebrow">YO‘L ILMI · UZDORNII.UZ</div><h1>${T('Аноним илмий сўров натижалари')}</h1><p>${T('Автомобил йўллари илмий-тадқиқот институти')}</p><span class="ig-cp">${esc(dPeriodLabel())}</span><span class="ig-cp">${T('Ҳисобот санаси')}: ${esc(dmy(todayBucket()))}</span></div>
+    <div class="ig-cr">${kpi('all', '#F5C518', fmt(all.length), tt('Жами жавоблар'))}${kpi('cit', '#38D9A9', fmt(lc.length), tt('Аҳоли'))}${kpi('exp', '#B197FC', fmt(le.length), tt('Мутахассислар'))}${kpi('map', '#74C0FC', covered + ' / 14', tt('Ҳудуд қамрови'))}${kpi('rep', '#FFA94D', fmt(reps.length), tt('Муаммо хабарлари'))}${kpi('star', '#FFE066', d2(dMean(lc, 'c04')) + ' / 5', tt('Йўл ҳолати баҳоси'))}</div></div>`]);
+  slides.push(['Умумий кўриниш', 'Динамика ва қатнашчилар таркиби', `<div class="ig-s21">${c(tt(bk.daily ? 'Кунлик динамика' : 'Ойлик динамика'), '', `<div class="d-legend"><span><i style="background:#08807F"></i>${T('Аҳоли')}</span><span><i style="background:#7B5EA7"></i>${T('Мутахассислар')}</span></div>` + dLine(bk.keys.map(bk.label), [{ color: '#08807F', vals: sc }, { color: '#7B5EA7', vals: se }], { h: 330 }))}
+    <div class="d-col">${c(tt('Қатнашчилар таркиби'), '', dDonut([{ label: tt('Аҳоли'), v: lc.length, color: '#08807F' }, { label: tt('Мутахассислар'), v: le.length, color: '#7B5EA7' }], fmt(all.length)))}${c('', '', `<div class="d-gauges">${dGauge(covered / 14 * 100, tt('Ҳудуд қамрови'), '#2F9E44', covered + '/14')}${dGauge(reps.length ? reps.filter(r => r.status === 'resolved').length / reps.length * 100 : null, tt('Ҳал қилинган хабарлар'), '#D9480F')}</div>`, 'd-plain')}</div></div>`]);
+  slides.push(['Ҳудудлар', 'Қайси ҳудуддан қанча жавоб келди', `<div class="ig-s11">${c(tt('Қатнашиш харитаси'), '', mapSVG(rc.slice(0, NOREG).map(v => v || undefined), { fmt: v => fmt(v) + ' ' + tt('жавоб'), noSmall: true }), 'd-map')}${c(tt('Энг фаол ҳудудлар'), 'n = ' + fmt(all.length), igRibbons(regItems.slice(0, 9).map(x => ({ ...x, color: '#08807F' })), all.length, { raw: true }))}</div>`]);
+  const cit = dOpt('citizen', 'c05', lc, { sort: true, len: 44 }), freq = dOpt('citizen', 'c02', lc), c10 = dOpt('citizen', 'c10', lc), pri = dOpt('citizen', 'c09', lc, { sort: true }), q04 = aggQ(SURVEYS.citizen.find(q => q.id === 'c04'), lc);
+  slides.push(['Аҳоли сўрови', 'Энг кўп безовта қиладиган муаммолар', `<div class="ig-s21">${c(tt('Муаммолар'), dNote(cit.n), igRibbons(cit.items.slice(0, 7), cit.n))}<div class="d-col">${c(tt('Йўллардан фойдаланиш'), '', dDonut(freq.items.map((x, i) => ({ ...x, color: DPAL[i] })), fmt(freq.n), tt('ЖАВОБ')))}${c('', '', `<div class="d-gauges">${dGauge(dMean(lc, 'c04') != null ? dMean(lc, 'c04') / 5 * 100 : null, tt('Йўл ҳолати'), '#E0A100', d2(dMean(lc, 'c04')))}${dGauge(dMean(lc, 'c08') != null ? dMean(lc, 'c08') / 5 * 100 : null, tt('Таъмирдан қониқиш'), '#2F9E44', d2(dMean(lc, 'c08')))}</div>`, 'd-plain')}</div></div>`]);
+  slides.push(['Аҳоли сўрови', 'Баҳолар, ўзгариш ва устувор йўналишлар', `<div class="ig-s111">${c(tt('Йўл ҳолати баҳоси'), dNote(q04.n), dVbars(['1', '2', '3', '4', '5'], q04.counts, ['#D9480F', '#F08C00', '#E0A100', '#74B816', '#2F9E44']))}${c(tt('12 ойдаги ўзгариш'), dNote(c10.n), dDonut(c10.items.map((x, i) => ({ ...x, color: ['#2F9E44', '#94A3B8', '#D9480F', '#E0A100'][i] })), fmt(c10.n), tt('ЖАВОБ')))}${c(tt('Биринчи навбатдаги йўналиш'), dNote(pri.n), igRibbons(pri.items, pri.n))}</div>`]);
+  const ep = dOpt('expert', 'e05', le, { sort: true, len: 44 }), act = dOpt('expert', 'e02', le), exp = dOpt('expert', 'e03', le), cause = dOpt('expert', 'e06', le, { sort: true }), test = dOpt('expert', 'e12', le, { sort: true });
+  slides.push(['Мутахассислар сўрови', 'Долзарб техник муаммолар', `<div class="ig-s21">${c(tt('Техник муаммолар'), dNote(ep.n), igRibbons(ep.items.slice(0, 7).map((x, i) => ({ ...x, color: ['#5F3DC4', '#7048E8', '#845EF7', '#9775FA', '#B197FC', '#C5B3FD', '#D0BFFF'][i] })), ep.n))}${c(tt('Фаолият йўналиши'), '', dDonut(act.items.map((x, i) => ({ ...x, color: DPAL[i] })), fmt(act.n), tt('ЖАВОБ')))}</div>`]);
+  slides.push(['Мутахассислар сўрови', 'Тажриба, сабаблар ва тадқиқот йўналишлари', `<div class="ig-s111">${c(tt('Иш тажрибаси'), dNote(exp.n), dVbars(['≤3', '3–5', '6–10', '11–20', '20+', '—'], exp.items.map(x => x.v), ['#B9A5DA', '#9C84CC', '#7B5EA7', '#5F4690', '#45306E', '#94A3B8']))}${c(tt('Эрта нуқсонлар сабаби'), dNote(cause.n), igRibbons(cause.items, cause.n))}${c(tt('Тажриба участкасида синаш'), dNote(test.n), igRibbons(test.items.slice(0, 6), test.n))}</div>`]);
+  const { d, mx, my } = matrixParts();
+  if (d.length) slides.push(['Муаммолар матрицаси', 'Кенг тарқалганлик ва жиддийлик', `<div class="ig-s21">${c(tt('Матрица'), '', matrixScatter(d, mx, my, false))}<div class="ig-quads ig-q1">${['pri', 'ser', 'wid', 'obs'].map(k => { const Qd = QUAD[k], items = d.filter(p => p.q === k); return `<div class="ig-quad" style="--qc:${Qd.c};--qb:${Qd.bg}"><div class="ig-qh"><span class="ig-qi">${igSvg(Qd.ico, 20)}</span><div><b>${T(Qd.t)}</b></div><span class="ig-qn">${items.length}</span></div>${items.length ? `<ul>${items.slice(0, 3).map(p => `<li><span>${p.k}</span>${esc(p.label)}<em>${Math.round(p.x)}%</em></li>`).join('')}</ul>` : ''}</div>`; }).join('')}</div></div>`]);
+  if (reps.length){ const by = k => reps.filter(r => r.status === k).length; const cats = RP_CATS.map((x, i) => ({ label: tt(x), v: reps.filter(r => r.category === x).length, color: DPAL[i] })).sort((a, b) => b.v - a.v);
+    slides.push(['Муаммо хабарлари', 'Фуқаролар юборган ихтиёрий хабарлар', `<div class="ig-s11">${c(tt('Хабарлар ҳолати'), 'n = ' + fmt(reps.length), dDonut(RP_STATUS.map(([k, l], i) => ({ label: tt(l), v: by(k), color: ['#3D6590', '#E0A100', '#2F9E44', '#D9480F'][i] })), fmt(reps.length), tt('ХАБАР')))}${c(tt('Муаммо турлари'), '', igRibbons(cats.filter(x => x.v), reps.length, { raw: true }))}</div>`]); }
+  slides.push(['Методика ва чекловлар', '', `<p class="ig-p">${esc(methodText())}</p>`]);
+  return slides;
+}
+async function exportInfographic(){
+  await Promise.all([loadLib('jspdf'), loadLib('h2c')]); await document.fonts.ready;
+  const box = document.createElement('div'); box.className = 'ig-root'; document.body.appendChild(box);
+  const slides = igSlides();
+  box.innerHTML = slides.map(([t, s, html], i) => t === 'cover' ? `<section class="ig-slide ig-cov">${html}</section>` :
+    `<section class="ig-slide"><header class="ig-sh"><img src="emblem.png" alt=""><div><h2>${T(t)}</h2>${s ? `<p>${T(s)}</p>` : ''}</div><em>${esc(dPeriodLabel())}</em></header><div class="dsh ig-body">${html}</div><footer class="ig-sf"><span>YO‘L ILMI · ${T('Аноним илмий сўров')}</span><span>${i + 1} / ${slides.length}</span></footer></section>`).join('');
+  try {
+    await Promise.all([...box.querySelectorAll('img')].map(im => im.complete ? 0 : new Promise(r => { im.onload = im.onerror = r; })));
+    dInlineSvg(box);
+    const PW = 338.67, PH = 190.5;
+    const pdf = new window.jspdf.jsPDF({ unit: 'mm', format: [PW, PH], orientation: 'landscape' });
+    const els = [...box.querySelectorAll('.ig-slide')];
+    for (let i = 0; i < els.length; i++){
+      const cv = await html2canvas(els[i], { scale: 1.6, backgroundColor: '#F4F7F7', logging: false, width: 1600, height: 900, windowWidth: 1600 });
+      if (i) pdf.addPage([PW, PH], 'landscape');
+      pdf.addImage(cv.toDataURL('image/jpeg', 0.9), 'JPEG', 0, 0, PW, PH);
+    }
+    downloadBlob(pdf.output('blob'), fileBase() + '-infografika.pdf');
+  } finally { box.remove(); }
+}
+
 /* O'zbekiston xaritasi: @svg-maps/uzbekistan (Victor Cazanave), CC BY 4.0 */
 const UZ_MAP = { vb: "0 0 793 517", aral: "m 134.41007,7.1297222 -3.4,6.4199998 -1,3.43 -0.61,3.82 2.02,2.82 1,3.02 -1.81,2.62 -2.82,5.23 -1.41,2.21 2.22,-1 1.61,-2.02 1.41,-1 3.82,0.6 2.42,0.6 0.2,3.23 -2.82,0.4 -0.2,8.25 -2.01,-1.01 -1.81,0.41 -1.82,2.01 0.61,2.42 3.22,2.61 3.02,1.81 -1.01,3.23 0,4.02 -1.41,3.02 -2.82,1.01 -1.81,-1.01 -1.2,-2.82 -1.62,0 0,3.42 1.21,1.61 0.2,6.24 0.41,4.03 3.02,1.81 2.21,-2.41 2.42,-4.23 1.81,-4.03 2.41,-1.41 3.02,1.61 2.42,-0.8 -0.81,-2.82 -1.21,-2.62 -0.8,-4.62 0.6,-2.62 1.41,-1.41 1.81,-0.2 2.22,0 1,-4.23 2.82,-6.04 3.22,-5.43 2.02,-5.84 -0.36,-7.73 0,0 56.78,40.99 0,0 -3.89,0.36 1.01,2.01 1.61,1.41 1.01,1.41 -0.81,3.82 -2.82,5.03 -4.63,4.63 -6.24,5.04 -1.61,3.42 1.01,1.81 -1.21,1.81 -3.42,0 -0.6,2.62 -7.05,2.819998 -4.83,1.61 -5.03,1 -3.63,-1.21 -2.01,0.61 -3.82,0.8 -1.21,-1 -2.42,-1.41 -3.62,2.21 -4.43,-0.2 -6.04,-0.6 -3.02,-0.41 -2.61,-2.21 -5.24,-0.799998 -1.81,-1.82 -2.21,-1 -1.01,-3.63 2.82,-1.81 1.81,-2.21 -0.8,-3.63 -1.61,-1 -2.62,1.21 -5.03,1.61 -1.82,0.8 -2.41,-0.2 -1.61,0.4 -1.01,2.02 -2.01,-0.61 -2.62,-2.01 -3.02,-0.2 -4.02,-1.61 -3.02,-1.41 -2.22,-2.62 -2.21,-5.23 -0.4,-5.24 3.02,-8.45 0.4,-2.62 -2.01,-3.62 -1.21,-2.82 -0.2,-6.04 0.4,-4.63 2.01,-5.43 3.02,-4.83 1.21,-5.64 2.62,-2.62 0.2,-5.83 2.01,-3.22 3.83,-3.43 0.2,-4.8299998 1.61,-3.22 0.17,-3.55 0,0", regions: [[1,"m 750.33007,320.40972 -0.11,-3.61 -0.31,-0.84 -4.01,-1.28 -2.25,-0.45 -0.24,0.17 -0.33,0 -9.25,-1.57 -2.24,-3.46 -0.62,-0.65 -3.02,-1.56 -4.16,-0.6 -0.2,1.45 -3.03,-4.48 0,0 1.9,-1.21 -2.2,-2.67 2.03,-1.9 1.19,-0.8 8.59,-2.19 3.68,0.03 0.57,0.26 0.73,0.56 3.33,0.74 1.46,0.15 4.88,-0.44 0.53,-0.27 0.4,-0.45 1.26,-5.87 0,0 0.24,0.15 0.67,-0.01 2.85,-1.35 0.76,-0.18 1.22,-0.92 1.13,-1.24 0.69,-0.07 0.15,0.18 1.32,0.35 0.97,0.68 0.89,0.05 0.79,0.4 0.86,-0.09 0.78,0.17 0.66,0.32 0.26,1.17 -0.1,0.65 -0.82,1.52 0.01,0.22 0.18,0.22 0.15,-0.02 0.46,-0.72 0.23,-0.05 0.24,-0.03 0.47,0.24 0.42,0.39 1.32,2.26 0.58,0.69 0.2,2 0.77,0.55 1.2,0.35 1.33,0.65 1.57,0.58 0.55,-0.2 1.82,0.29 0.94,-0.4 0.92,-0.19 0.68,0.21 2.21,-0.56 0.72,0.02 0.82,0.45 1.52,1.67 0.38,1.05 0.17,0.15 0.66,0.16 0.51,-0.04 0.65,-0.25 0.19,-0.3 0.64,-0.33 0.4,-0.48 0.58,-0.02 0.35,-0.21 -0.15,-0.54 -0.58,-0.4 -0.35,-0.49 0.43,-1.42 0.23,-0.23 0.43,0.01 1.01,1.46 0.9,0.2 1.13,0.76 0.95,-0.52 1.5,0.07 0.43,0.38 0.23,0.97 -0.43,1.74 -0.43,0.61 -0.45,0.31 -2.88,1.21 -1.66,0.24 -0.63,0.87 -1.16,0.8 -1.4,0.78 -0.81,0.17 -0.05,0.23 -0.87,0.2 -1.34,0.74 -1,0.96 -1.54,0.5 -1.13,-0.15 -0.79,0.11 -0.31,0.36 -0.05,0.32 0.14,0.44 0.38,0.46 0.03,0.34 -0.74,0.61 -0.1,0.42 0.18,2.74 -0.07,1.07 -0.65,0.21 -0.52,-0.3 -0.96,-0.98 -1.5,-0.34 -0.32,0.37 -0.05,0.76 -0.87,0.63 -0.14,0.24 -0.21,1.4 -0.58,1.07 -0.67,0.16 -0.42,-0.04 -1.39,-1.12 -1.47,-0.07 -0.69,-0.38 -0.91,-0.87 -0.51,-0.18 -0.68,0.29 -0.21,-0.04 -1.37,-1.67 -0.55,-1 -1.39,-1.17 -0.4,-0.19 -0.98,0.43 -1.1,0.01 -0.4,0.54 0.15,0.28 1.12,0.38 0.32,0.31 0.46,1.03 1.05,0.32 0.41,0.56 -0.04,0.55 -0.35,0.4 -1.03,0.1 -0.27,0.19 -0.17,0.51 0.14,0.45 1.08,-0.11 0.26,0.37 0.23,1.47 0.49,0.53 0.24,0.75 -1.14,2.67 0.28,0.83 -0.07,0.64 -0.17,0.16 -0.3,0.06 -1.48,-0.38 -0.45,-0.27 -1.55,-1.6 -0.65,-0.46 -0.29,-0.1 -0.8,0.3 -0.32,-0.21 -0.5,-0.71 -0.29,-0.21 -0.9,0.01 -0.27,-0.11 -0.18,-0.4 0.33,-1.13 -0.06,-0.25 -0.45,-0.27 z"],[2,"m 421.26007,383.36972 -3.77,3.59 -3.35,2.22 -0.57,0.11 -4.4,4.71 -0.35,1.03 0.15,0.86 0.71,1.2 0.83,0.88 0.82,1.17 0.23,0.51 -0.28,0.61 -18.12,6.64 -5.61,6.23 0,0 -2.13,-2.3 -0.41,-0.03 -1.18,0.3 -2.1,1.21 -1,0.26 -1.05,0.02 -1.38,-0.18 -0.85,-0.42 -2.95,-2.43 -2.87,-2 -6.79,-5.22 -1.82,-1.17 -4.68,-3.44 -1.31,-1.29 -1.15,-1.39 -0.29,-0.63 -0.41,-0.37 -0.78,-1.23 -3.57,-3.46 -2.02,-2.15 -3.97,-2.81 -4.38,-2.62 -4.45,-3.15 -4.24,-2.78 -10.26,-7.3 -6.96,-4.77 -14.33,-10.53 -1.18,-1.1 -0.91,-1.29 -0.16,-0.53 -0.2,-0.9 0.06,-0.55 -0.29,-0.7 -0.13,-1.75 -1.41,-2.07 0.02,-0.65 0.69,-1.19 0.08,-2.63 -0.38,-1.01 -0.14,-1.23 -0.59,-2.04 -0.06,-1.14 -0.23,-0.77 0.04,-0.6 0.36,-0.91 -0.03,-1.01 -0.75,-1.34 -1.16,-1.05 -0.72,-1.06 -0.06,-0.51 0.5,-1.54 0.29,-1.47 -0.04,-0.31 -1.32,-0.52 -1.32,-0.84 -1.32,-1.45 -1.27,-0.57 -1.32,-0.87 -0.4,-0.56 0,0 6.28,-7.61 4.59,-5.13 0.79,-3.8 0.03,-1.54 -0.68,-1.15 -5.91,-6.68 -3.24,-3.33 0,0 10.94,-5.06 -13.78,-19.18 0,0 0.56,-0.28 3.67,-0.92 13.55,-3.21 1.05,-0.08 3.34,6.7 1.39,2.06 2.15,2.32 2.39,1.55 3.54,1.9 1.57,1.58 2.08,4.35 1.4,5.15 0.57,1.39 0.88,-0.09 0.45,-0.37 2.04,-0.05 3.16,0.91 5.38,2.31 8.48,4.6 9.83,5.7 2.12,1.67 0.56,1.05 0.34,1.49 -0.48,2.23 3.4,-0.09 2.64,-0.23 0.55,-0.19 5.38,-12.19 1.04,-1.09 2.19,-1.17 0.88,0.15 1.67,1.93 0.1,7.61 16.19,1.89 0.19,-0.49 0.82,-4.49 0.57,-0.19 5.02,-0.58 3.79,-0.06 2.27,-0.38 1.13,-2.68 0.72,-2.1 0.45,-0.19 0.97,0.22 0.79,2.83 2.14,10.12 1.14,1.1 0.8,0.42 1.03,0.34 8.63,1.19 5.93,0.63 7.97,1.14 -1.4,9.26 -3.99,2.81 -0.17,1.03 -1.45,4.13 -3.35,4.14 -0.64,0.61 -0.94,0.38 -3.85,-0.23 -2.9,-0.54 -2.01,-0.99 -0.82,-0.79 -2,-1.3 -2.06,-0.12 -1.11,0.48 -0.36,0.62 0.36,3.32 -0.45,4.36 -1.29,5.71 -2.53,4.78 -2.13,2.47 -4.4,2.67 -0.89,0.33 -1.42,2.72 4.27,5.79 1.19,1.15 7.06,2.67 1.08,0.06 3.2,-0.78 4.91,3.69 4.39,9.39 0.36,1.15 z"],[11,"m 673.77007,331.35972 0.1,-0.66 -0.23,-0.55 -0.74,-0.66 -2.91,-1.31 -1.63,-0.33 -1,-0.4 -0.32,0 -0.9,0.43 -0.43,-0.03 -0.46,-0.21 -0.33,-0.37 -0.46,-1.11 -0.29,-0.31 -0.28,-0.1 -0.15,-0.74 -0.91,-1.77 -0.06,-0.61 0.13,-0.2 0.81,-0.22 1,-0.81 1.19,-0.22 1.1,-0.57 2.05,-0.72 0.8,0 0.47,-0.41 0.12,-0.81 0.44,-0.44 0.14,-0.89 0.19,-0.4 0.4,-0.22 0.59,-0.08 0.77,0.07 0.48,-0.36 0.72,-0.02 0.43,-0.16 0.87,-1.11 1.11,-2.22 0.36,-0.38 0.65,-0.18 0.68,-0.73 0.51,-0.17 0.15,-0.28 0.41,-0.08 0.41,-0.5 0.97,-0.22 0.4,0.28 0.32,0.03 0.05,-0.66 -0.18,-0.99 0.31,-0.23 0.28,0.25 0.66,-0.04 0.44,-0.58 0.3,-1 0.58,-0.53 0.06,-0.26 0,0 0.34,-0.09 0.26,-0.26 4.87,-1.25 3.37,-0.61 6.76,-0.1 0,0.22 -0.37,0.52 -1.36,1.66 0.83,1.97 1.87,1.86 5.59,2.73 0.4,0.08 0.75,-0.42 3.02,-2.85 0.76,-0.99 0.74,-1.45 1.24,-0.8 4.11,-2.23 3.44,-1.03 0,0 3.03,4.48 0.2,-1.45 4.16,0.6 3.02,1.56 0.62,0.65 2.24,3.46 9.25,1.57 0.33,0 0.24,-0.17 2.25,0.45 4.01,1.28 0.31,0.84 0.11,3.61 0,0 -0.49,0.04 -1.07,-0.26 -0.39,0.08 -0.51,1.38 -0.3,0.5 -0.63,0.6 -0.46,0.24 -0.37,0.07 -0.59,-0.2 -0.89,-0.59 -0.46,1.04 0.45,1.71 -0.14,0.34 -0.64,0.71 -0.07,0.57 -0.29,0.4 -1.37,0.41 -1.04,1.34 -0.51,0.38 -0.8,1.13 -1.19,0.52 -0.93,0.86 -0.12,0.26 0.21,0.5 0.98,0.23 0.98,0.89 -0.07,0.49 -1.11,1.03 -0.46,1.08 -0.29,0.32 -0.66,0.33 -0.62,-0.02 -1.27,-0.92 -2.02,-0.47 -0.48,0.39 -0.13,0.48 0.05,0.27 0.74,1.13 0.02,0.53 -0.75,0.5 -0.54,-0.03 -2.49,1.59 -1.32,0.42 -0.92,0.66 -0.35,0.06 -0.25,-0.14 -0.46,-0.85 -0.43,-0.51 -0.24,-0.07 -0.36,-0.4 -0.15,-0.36 0.17,-1.9 -0.19,-0.81 -0.68,-0.91 -0.52,-0.36 -0.77,-0.08 -1.23,0.12 -0.11,0.84 0.24,1.43 -0.21,0.95 0.08,0.56 -0.12,0.2 -0.29,-0.03 -0.81,-0.96 -1,0 -0.55,0.19 -0.92,-0.58 -1.77,-0.79 -0.22,-0.54 0.19,-1.35 -0.24,-0.52 -1.3,-0.03 -1.54,-0.4 -0.63,-0.5 -1.09,-1.23 -0.41,-0.27 -0.49,-0.15 -0.5,0.22 -0.62,0.06 -0.16,-0.31 0.09,-0.39 -0.32,-0.25 -1.53,0.64 -0.75,0.1 -0.27,-0.1 -0.15,-0.27 -0.02,-1 -1.54,0.11 -1.01,-0.34 -1,-0.09 -0.83,0.11 -1.38,0.46 -0.98,-0.02 -0.61,0.21 -2.56,1.78 -1.95,0.35 -2.07,0.9 -0.45,0.29 -0.14,0.27 0.31,0.92 -0.11,0.97 -2.38,0.07 -1.95,0.35 -0.27,-0.09 -1.7,1.26 -2.47,1.1 -1.58,0.33 -1.4,0.12 -3.13,0.69 -0.83,-0.34 -1.18,-2.14 -0.32,-0.88 -0.72,-0.39 -0.53,-0.94 0.13,-0.11 0.07,-1.28 0.37,-0.99 -0.55,-1.75 z"],[3,"m 580.63007,374.69972 -0.48,0.25 -0.21,1.54 -0.32,1.02 -0.82,0.73 -1.08,-0.38 -1.15,0.26 -2.96,-0.47 -1.86,0.81 -0.39,-0.12 -0.79,-0.76 -0.51,-0.24 -1.42,-0.32 -1.77,-0.21 -1.26,0.14 -0.93,0.26 -0.74,-0.13 -1.02,-0.59 -0.74,0.1 -2.23,-0.16 -0.97,-0.48 -0.74,-0.19 -1.09,0.09 -0.6,-0.15 -1.1,-0.85 -0.91,-0.37 -1.37,-0.08 -0.92,0.1 -1.87,-0.84 -0.96,-0.88 -1.38,-0.08 -2.43,-1.65 -0.7,0.39 -1.21,0.32 -1.93,-0.83 -0.4,-0.01 -0.88,1.02 -1.09,0.38 -0.64,0.45 -0.94,1.53 -0.58,0.16 -1.43,0.03 -3.98,1.49 -0.12,0.68 0.2,1.61 -0.41,0.51 -2.22,-0.55 -0.46,0.11 -0.35,0.8 -0.02,1.31 0.32,0.51 0,0 -4.53,-3.82 -1.03,-1.05 -0.65,-0.96 -0.21,-0.95 -0.02,-4.16 0.1,-0.37 3.22,-5.24 0.76,-0.91 0.69,-0.54 2.16,-1.03 1.54,-0.38 1.3,-0.15 -0.08,-1.02 -1.07,-5.96 -0.21,-0.24 -11.87,-2.53 -4.81,-0.4 -2.12,-0.8 -5.83,-3.93 -0.35,-3.71 0.1,-0.35 1.24,-0.29 0.24,-0.16 0.45,-1.34 0.07,-0.81 -1.44,-2.81 -1.86,-1.66 -0.84,-4.1 -0.1,-3.93 0.14,-0.77 0.83,-1.83 -0.01,-1.1 -0.96,-2.18 -4.61,-0.1 -7.79,-0.92 0,0 0.73,-1.79 4.43,-8.59 3.12,-5.32 0.28,-0.74 -1.57,-6.86 -0.23,-0.53 -0.25,-0.23 -4.27,-1.05 -0.95,-0.58 -0.72,-1.27 -1.13,-10.64 6.71,-0.22 0.29,-2.93 0.22,0.04 0.52,-4.76 0,0 17.4,1.31 4.64,0.52 2.72,0.01 0.85,0.56 0.87,0.13 1.25,-0.41 1.27,-0.2 15.41,0.47 1.41,1.29 0.87,0.23 2.05,2.49 3.32,3.08 1.47,-1.3 0.84,1.19 3.05,-1.98 1.38,1.29 0.59,-0.26 0.79,0.47 -2.47,0.53 -1.41,1.48 1.39,3.45 -1.48,1.47 0.08,5.22 -4.07,0.15 -0.73,2.28 1.44,2 2.44,0.68 5.77,3.4 3.59,4.03 3.79,1.34 0.44,0.38 0,0 -0.17,2.84 -0.34,0.61 -1.86,-0.1 -2.1,0.54 -0.48,4.89 0.16,0.27 2.11,-1.02 0.33,-0.1 0.16,0.2 -0.15,0.77 -0.77,2 -4.95,11.04 -0.2,1.52 0.15,0.96 0.34,0.9 0.66,0.97 0.32,0.05 6.55,0.31 4.57,-0.17 4.02,-0.82 2.28,-0.79 7.13,-1.64 0.31,0.68 -1.01,6.41 0,0 -1.55,0.28 -0.09,0.14 -2.89,0.84 -0.24,0.6 0.86,0.8 2.62,1.54 1.23,-0.03 2.15,-0.45 1.31,-0.56 2.87,-0.81 1.23,-0.55 3.43,-0.89 1.68,-0.21 3.15,-0.11 0.84,0.65 0.41,1.28 0.45,2.38 -0.32,0.66 -0.75,0.06 -1.53,-0.36 -0.9,-0.01 -0.75,0.03 -1.52,0.35 -1.17,0.88 -0.21,1.04 -0.15,0.12 -0.46,-0.26 -0.3,-1.29 -0.73,-1.1 -0.65,-0.1 -0.58,0.2 -0.24,0.28 -0.03,0.53 0.35,0.57 0.94,0.94 0.05,0.63 -0.41,1.35 0.03,0.3 1.5,1.4 2.61,3.24 0.54,1.1 0.04,0.75 -0.2,0.69 -0.71,0.72 -0.81,0.1 -0.62,-0.31 -0.6,-0.94 -0.07,-1.78 -1.35,-3.21 -0.72,-0.88 -0.4,-0.07 -0.47,0.22 -0.12,0.4 0.08,1.1 1.04,1.98 0.81,1.92 0.03,0.69 -0.36,0.8 -0.36,0.27 -0.92,0.21 -0.3,0.39 -0.27,1.43 -0.24,0.22 -0.46,0.11 -0.56,-0.42 -0.31,-1.27 -0.78,-0.89 -0.46,-0.13 -1.47,1.23 -0.51,-0.3 -1.2,-0.15 -0.09,1.15 0.3,1.67 -0.32,1.31 -0.49,0.85 -0.25,0.92 -0.3,0.56 -0.64,0.27 -0.63,0.04 -0.42,0.51 0.27,0.64 1.88,2.68 -0.27,1.72 -2.37,2.68 z"],[6,"m 749.31007,281.14972 -0.5,-0.84 -0.46,-0.29 -0.45,-0.07 -0.45,0.24 -1.05,-0.35 -0.76,-0.03 -1.88,1.36 -0.35,0.08 -0.68,-0.3 -1.74,-1.12 -1.14,-0.31 -1.22,-0.14 -1.16,0.79 -0.46,-0.22 -0.56,-0.05 -1.62,-0.65 -0.32,-0.41 0.02,-0.88 -0.56,-0.06 -0.37,-0.2 -0.07,-0.21 0.64,-2 0.92,-1.61 0.78,-0.8 0.47,-0.82 0.56,-1.35 -0.05,-0.25 -1.08,-0.58 -0.85,-1.03 -0.28,-0.65 0.13,-1.3 -0.14,-0.37 -0.38,-0.28 -0.41,0.24 -0.34,0.56 -0.81,0.17 -0.25,-0.17 -0.06,-0.19 0.26,-1.3 -0.62,-1.06 -1.4,-1.35 -1.05,-2.21 -0.37,-0.1 -0.14,0.12 -0.11,1.69 -0.17,0.26 -0.31,0.07 -0.21,-0.41 -0.1,-0.68 -0.31,-0.27 -0.38,-0.03 -0.63,0.45 -0.12,0.4 0.41,0.66 -0.06,0.56 -0.27,0.21 -0.42,-0.26 -0.41,-0.71 -0.1,-0.46 0.09,-0.43 0.84,-1.1 0.46,-0.83 0.07,-0.47 -0.24,-1.41 0.13,-0.3 -0.06,-0.74 0.43,-0.9 -0.35,-0.61 -1.14,-0.05 -0.36,0.1 -0.77,0.72 -0.76,1.36 -0.44,0.5 -1.26,0.43 -0.24,0.35 0.05,0.42 0.32,0.24 1.14,0.11 0.57,0.23 0.5,0.78 0.13,0.68 -0.34,1.22 -0.44,0.81 -0.04,0.41 0.8,1.23 -0.29,0.66 -0.66,0.72 -0.36,0.7 -0.27,0.98 -0.22,0.01 -0.36,-0.25 -0.26,0.25 -0.32,0.72 -0.6,0.49 -0.17,0.58 -0.17,0.04 -0.25,0.95 -0.38,0.32 -0.6,-0.16 -0.61,-0.69 -0.4,-0.22 -0.88,-0.02 -0.42,0.35 -0.67,0.14 -0.82,-0.51 -0.32,0.07 -1.44,1.72 -0.05,0.41 0.25,0.77 -0.26,0.85 0,0.53 0.18,0.37 0.86,0.37 0.3,0.72 -0.89,2 -0.32,1.99 -0.71,1.61 -0.03,0.37 -1.03,1.12 -0.53,0.04 -0.26,-0.17 -0.15,-0.29 -0.23,-1.77 -0.23,-0.49 -0.79,-0.83 -0.39,-0.19 -0.54,0.01 -0.51,0.3 -0.35,0.41 -0.23,1.41 -0.4,0.76 -0.8,0.75 -0.51,0.12 -0.38,-0.11 -0.14,-0.3 0.22,-2.39 -0.26,-1.43 -0.26,-0.42 -0.95,-0.63 -0.3,-0.04 -0.62,0.29 -0.13,0.4 0.04,0.54 -0.31,0.23 -0.28,-0.06 -0.43,-1.06 -0.32,-0.01 -0.35,0.3 -0.47,0.72 -0.48,-0.02 -0.26,0.15 -0.83,0.88 -0.5,0.29 -0.4,0.03 -1.21,-0.43 -0.41,-0.37 -0.61,-1.02 -0.8,-0.19 -1.23,-0.8 -0.59,0.03 -2.66,1.81 -0.56,-0.2 -0.54,-1.23 -0.92,-0.86 -0.86,-0.54 -0.58,-0.85 -0.53,-0.5 -0.27,-0.04 -0.71,0.32 -0.47,0.68 -0.83,2.06 -0.3,0.44 -0.33,0.16 -0.86,-0.35 -0.5,-0.61 -0.22,-0.9 0.03,-1.09 0.74,-0.95 0.18,-0.6 -0.1,-0.35 -0.62,-0.91 -0.25,-0.74 -0.07,-1.79 0.42,-0.92 0.25,-1.16 -0.49,-2.05 -2.55,-4.08 -0.42,-1.17 -0.19,-0.16 -1.21,-0.34 -0.31,0.03 -1.14,0.85 -1.23,-0.06 -1.52,0.48 -0.98,0.84 -0.41,0.74 -1.68,1.39 -2.08,0 -0.5,-0.54 0,0 -0.68,1.93 -2.97,4.11 0.67,7.3 1.91,2.62 0.66,1.34 0.24,2.33 0.03,1.75 -0.15,0.88 0.2,0.42 0,0 0.45,-0.02 0.73,0.4 0.27,0.68 1.1,0.89 0.07,0.62 0.32,0.24 0.88,1.19 0.68,0.02 0.55,1.37 1.01,1.25 0.39,0.89 1.11,1.65 0.46,1.18 0.27,0.01 0.12,0.37 0.97,0.83 0.56,1.37 0.83,0.31 0.53,0.47 0.73,0.99 -0.48,0.38 -0.17,-0.09 -0.29,0.18 0.08,0.32 -0.19,0.29 -0.37,0.1 -0.57,-0.25 -0.47,-1.21 -0.37,1.24 0.04,0.71 0.32,0.64 0.83,-0.24 1.23,0.1 0.85,0.45 -0.28,0.18 0.9,0.04 0.43,0.23 1,0.85 0.22,0.49 0,0 0.34,-0.09 0.26,-0.26 4.87,-1.25 3.38,-0.61 6.75,-0.1 0,0.22 -0.37,0.52 -1.36,1.66 0.83,1.97 1.88,1.85 5.58,2.73 0.4,0.08 0.76,-0.42 3.02,-2.85 0.76,-1 0.75,-1.45 1.23,-0.79 4.11,-2.23 3.44,-1.03 0,0 1.9,-1.21 -2.2,-2.67 2.03,-1.89 1.2,-0.8 8.59,-2.19 3.67,0.03 0.58,0.25 0.73,0.56 3.33,0.75 1.46,0.15 4.88,-0.44 0.53,-0.27 0.4,-0.46 1.26,-5.86 0,0 -0.42,-0.26 -0.45,-0.58 0.16,-0.33 1.26,-0.3 0.53,-0.41 0.47,-1.02 -0.45,-0.82 -0.77,-4.63 z m -70.46,14.69 -3.18,-4.31 -1.22,-0.9 -1.01,-0.03 -0.19,-0.68 0.27,-0.47 0.73,-0.56 -0.27,0.38 1.2,0.51 1.51,1.77 1.73,2.35 0.64,1.58 -0.21,0.36 z"],[5,"m 498.40007,274.98972 -0.52,4.76 -0.22,-0.04 -0.29,2.93 -6.71,0.22 1.13,10.64 0.72,1.27 0.95,0.58 4.27,1.05 0.25,0.23 0.23,0.53 1.57,6.86 -0.28,0.74 -3.12,5.32 -4.43,8.59 -0.73,1.79 0,0 -1.26,-3.47 -1.86,-2.66 -0.97,-1.12 -0.58,-0.27 -2.11,1.92 -2.35,1.29 -1.38,0.11 -1.83,-0.25 -1.04,-0.79 -1.03,-1.55 -1.19,-0.09 -1.11,0.19 -0.91,1.08 -2.15,4.68 -0.59,4.91 0.25,0.35 0.54,0.2 0.37,0.72 -0.17,2.27 -0.88,6.12 -0.86,1.34 -2.3,6.07 0.2,0.98 0.8,0.1 1.43,-0.92 0.82,0.07 0.18,0.45 -0.14,1.12 -0.43,0.62 -3.49,3.29 -1.63,0.76 -8.91,1.93 -1.22,-0.2 -5.38,-2.3 -2.09,-1.14 -0.46,-1.04 -1,-1.55 -5.48,-2.07 -1.01,-0.17 -0.52,0.28 -0.35,0.57 -0.16,0.7 0.05,0.97 -0.42,5.8 -1.83,5.54 -0.71,1.29 -0.52,0.3 -0.59,0.01 -2.85,-0.88 -1,-0.49 -8.65,2.92 -0.5,0.35 -0.08,0.37 0.33,0.77 1.48,1.53 0.97,0.81 0.94,1.45 1.35,5.22 -0.17,0.97 -0.51,1.46 -1.17,2.34 -0.04,0.63 0.17,0.81 0.81,1.81 2.12,3.8 0,0 -0.4,0.43 -0.53,0.21 -2.6,0.4 -1.39,0.37 -0.8,0.38 -1.17,0.81 0,0 0,0 0,0 -0.29,-3.38 -0.36,-1.15 -4.39,-9.39 -4.91,-3.69 -3.2,0.78 -1.08,-0.06 -7.06,-2.67 -1.19,-1.15 -4.27,-5.79 1.42,-2.72 0.89,-0.33 4.4,-2.67 2.13,-2.47 2.53,-4.78 1.29,-5.71 0.45,-4.36 -0.36,-3.32 0.36,-0.62 1.11,-0.48 2.06,0.12 2,1.3 0.82,0.79 2.01,0.99 2.9,0.54 3.85,0.23 0.94,-0.38 0.64,-0.61 3.35,-4.14 1.45,-4.13 0.17,-1.03 3.99,-2.81 1.4,-9.26 -7.97,-1.14 -5.93,-0.63 -8.63,-1.19 -1.03,-0.34 -0.8,-0.42 -1.14,-1.1 -2.14,-10.12 -0.79,-2.83 -0.97,-0.22 -0.45,0.19 -0.72,2.1 -1.13,2.68 -2.27,0.38 -3.79,0.06 -5.02,0.58 -0.57,0.19 -0.82,4.49 -0.19,0.49 -16.19,-1.89 -0.1,-7.61 -1.67,-1.93 -0.88,-0.15 -2.19,1.17 -1.04,1.09 -5.38,12.19 -0.55,0.19 -2.64,0.23 -3.4,0.09 0.48,-2.23 -0.34,-1.49 -0.56,-1.05 -2.12,-1.67 -9.83,-5.7 -8.48,-4.6 -5.38,-2.31 -3.16,-0.91 -2.04,0.05 -0.45,0.37 -0.88,0.09 -0.57,-1.39 -1.4,-5.15 -2.08,-4.35 -1.57,-1.58 -3.54,-1.9 -2.39,-1.55 -2.15,-2.32 -1.39,-2.06 -3.34,-6.7 -1.05,0.08 -13.55,3.21 -3.67,0.92 -0.56,0.28 0,0 -20.92,-28.67 12.85,-7.1 -6.74,-12.15 1.26,-15.77 27.66,-52.21 -15.44,-4.18 -5.85,-10.49 0,0 42.36,-8.25 20.45,-3.61 3.48,0.68 3.01,0.36 9.7,1.05 5.93,0.38 2.4,0.42 14.18,1.09 13.64,0.67 0.2,-0.15 0.85,-0.04 10.52,-5.17 7,-3.06 4.38,-2.19 2.06,-0.51 1.08,-0.11 1.67,0.07 0.83,0.32 0.76,0.58 0.99,1.14 5.73,12.62 2.02,1.91 3.6,3.74 10.88,9.68 1.5,6.07 6.64,21.39 12.57,-5.92 0.35,31.3 -0.05,7.21 -0.58,-0.18 -2.42,-1.23 -0.25,0 -0.1,6.6 -0.91,1.1 -0.3,16.64 0.07,2.15 24.14,2.92 3.48,39.7 z"],[4,"m 421.26007,383.36972 1.17,-0.81 0.8,-0.38 1.39,-0.37 2.6,-0.4 0.53,-0.21 0.4,-0.43 0,0 0.69,0.16 17.55,0.53 1.49,-0.18 1.31,-0.55 1.43,-1.07 0.19,-0.27 0.04,-0.33 4.31,0.88 3.3,3.81 2.77,4.65 0.09,1.49 0.22,0.21 0.72,0.25 3.08,0.78 1.53,-0.04 2.21,-1.38 3.27,-1.67 7.55,-1.87 0.63,0.16 1.17,0.75 1.65,1.44 1.64,1.15 0.69,0.33 0.3,-0.01 3.64,-1.56 0.82,-0.96 1.1,-1.78 0.83,-0.95 0.81,-0.28 1.19,-0.06 8.57,1.53 0.63,0.67 0.49,1.32 -0.11,1.26 -0.46,1.7 0.06,0.58 0.33,0.48 0.93,0.53 1.89,0.15 3.88,-0.24 0.82,-0.21 0.42,-0.48 0.11,-0.35 -0.07,-1.78 0.43,-0.48 0.88,-0.05 4.46,1.27 2.56,1.09 3.84,1.19 1.65,0.32 1,-0.23 0,0 0.38,1.58 1.39,2.41 0.73,0.75 0.96,0.53 1.76,0.37 0.62,0.41 0.85,0.29 0.8,0.02 1.03,-0.22 1.08,0.19 1.02,0.47 0.65,1.67 0.57,0.23 1.59,0.08 0.28,0.29 -0.01,0.57 -0.35,0.51 -0.21,2.5 0.44,1.26 0.13,2.05 0.39,0.56 0,0 -0.8,0.82 -0.98,0.58 -3.99,0.23 -0.86,0.26 -0.51,0.25 -0.67,0.57 -0.45,0.84 -0.06,0.4 0.54,3.14 1.02,2.1 0.38,0.46 0.15,0.52 0.13,4.2 -1.34,4.3 -0.54,-0.18 -1.41,-1.43 -1,-0.32 -1.43,-0.07 -1.14,0.33 -0.45,0.34 -0.59,0.64 -0.81,1.3 -1.19,2.22 -8.89,8.88 -0.72,3.35 -0.16,1.52 -0.37,1.4 -0.45,0.87 -2.42,2.43 -1.83,1.28 -3.54,1.85 -11.58,12.1 -0.43,1.25 -1.04,4.27 0.27,0.9 0,0 -2.39,-2.79 -1.05,-0.67 -1.48,-0.61 -3.19,-0.35 -2.63,0.82 -0.57,0.06 -1.26,-0.33 -1.23,-1.07 -2.79,-1.64 -1.83,-2.07 -1.29,-2.33 -0.47,-0.3 -1.9,-0.11 -3.5,-1.03 -0.63,-0.4 -0.5,-0.97 -1.17,-0.4 -0.87,-0.13 -0.76,-0.8 -0.47,-0.17 -1.37,0.07 -0.83,-0.27 -0.9,-0.6 -1.91,-1.96 -0.9,-0.24 -1.07,0.01 -0.97,0.27 -0.73,1.4 -0.56,-0.07 -0.14,0.1 -0.16,0.64 -0.37,0.17 -0.53,0 -4.68,-0.96 -9.93,-3.92 -1.95,-1.12 -6.41,-4.13 -1.85,-1.49 -2.7,-2.52 -7.61,-7.6 -0.58,-0.39 -2.73,-1.25 -3.5,-1.33 -2.94,-1.37 -1.73,-1.26 -0.61,-0.66 -8.98,-5.55 -2.72,-1.9 -5.54,-5.13 -1.19,-1.31 0,0 5.61,-6.23 18.12,-6.64 0.28,-0.61 -0.23,-0.51 -0.82,-1.17 -0.83,-0.88 -0.71,-1.2 -0.15,-0.86 0.35,-1.03 4.4,-4.71 0.57,-0.11 3.35,-2.22 z"],[0,"m 157.43007,23.739722 0.35,7.72 -2.01,5.84 -3.22,5.44 -2.82,6.04 -1.01,4.23 -2.21,0 -1.81,0.2 -1.41,1.41 -0.6,2.62 0.81,4.63 1.21,2.62 0.81,2.82 -2.42,0.81 -3.02,-1.61 -2.42,1.41 -1.81,4.03 -2.42,4.23 -2.21,2.42 -3.02,-1.81 -0.4,-4.03 -0.2,-6.24 -1.21,-1.61 0,-3.45 1.61,0 1.21,2.82 1.81,1.01 2.82,-1.01 1.41,-3.02 0,-4.03 1.01,-3.22 -3.03,-1.81 -3.22,-2.62 -0.6,-2.42 1.81,-2.01 1.81,-0.4 2.01,1.01 0.2,-8.25 2.82,-0.4 -0.2,-3.22 -2.42,-0.6 -3.82,-0.6 -1.41,1.01 -1.61,2.01 -2.21,1.01 1.41,-2.21 2.82,-5.23 1.81,-2.62 -1.01,-3.02 -2.01,-2.82 0.6,-3.82 1.01,-3.42 3.4,-6.4299998 0,0 23.01,16.5899998 z m -38.32,-23.3999998 -0.18,3.55 -1.61,3.22 -0.2,4.8299998 -3.82,3.42 -2.01,3.22 -0.2,5.84 -2.62,2.62 -1.21,5.64 -3.02,4.83 -2.01,5.43 -0.4,4.63 0.2,6.04 1.21,2.82 2.01,3.62 -0.4,2.62 -3.02,8.45 0.4,5.23 2.21,5.23 2.21,2.62 3.02,1.41 4.03,1.61 3.02,0.2 2.62,2.01 2.01,0.6 1.01,-2.01 1.61,-0.4 2.42,0.2 1.81,-0.81 5.03,-1.61 2.62,-1.21 1.61,1.01 0.81,3.62 -1.81,2.21 -2.83,1.83 1.01,3.62 2.21,1.01 1.81,1.81 5.23,0.809998 2.62,2.21 3.02,0.4 6.04,0.6 4.43,0.2 3.62,-2.21 2.42,1.41 1.21,1.01 3.82,-0.81 2.01,-0.6 3.62,1.21 5.03,-1.01 4.83,-1.61 7.05,-2.819998 0.6,-2.62 3.42,0 1.21,-1.81 -1,-1.8 1.61,-3.42 6.24,-5.03 4.63,-4.63 2.82,-5.03 0.81,-3.82 -1.01,-1.41 -1.61,-1.41 -1.01,-2.01 3.88,-0.35 0,0 21.68,15.65 2.21,7.05 6.07,6.13 6.39,7.709998 0.29,0.64 0.64,0.59 2.53,3.01 5.7,7.01 16.83,20.9 1.63,1.56 0.55,0.05 0,0 5.85,10.5 15.43,4.18 -27.66,52.2 -1.26,15.77 6.74,12.15 -12.85,7.1 20.92,28.67 0,0 13.79,19.18 -10.94,5.06 0,0 -2.55,1.21 -0.65,-0.19 -0.27,-0.22 -4.56,-7.41 -1.5,-2.77 -8,-8.81 -3.08,-1.91 -3.52,-1.86 -8.95,-2.06 -3.04,-0.02 -0.62,0.2 -1.39,0.77 -0.78,0.89 -1.17,2.3 -0.51,1.87 -0.72,0.77 -1.49,0 -2.25,-1.44 -0.25,-1.16 -0.37,-0.87 -2.02,-2.27 -0.71,-0.61 -0.74,-0.29 -2.16,-0.36 -1.41,-0.58 -5.96,-4.54 -8.23,-7.31 -1.57,-1.5 -3.35,-3.9 -5.17,-4.83 -0.69,-0.31 -0.67,-0.65 -0.37,-0.46 -3.08,-5.39 -0.41,-2.46 -0.04,-2.63 -0.17,-0.58 -0.39,-0.48 -5.28,-1.12 -4.26,1.39 -1.9,0.84 -2.67,5.23 0,0 -0.22,-0.53 -0.5,-0.6 -0.55,-0.39 -2.42,-0.83 -0.81,-0.51 -1.78,-2.19 -0.17,0.04 -0.33,-0.35 -0.88,0.2 -1.26,-1.24 -0.19,-0.81 0.19,-0.34 0.56,-0.45 2.82,-0.2 0.35,-0.45 -0.2,-0.8 -0.51,-0.73 -0.41,-0.97 -0.22,-0.94 -0.16,-2.27 -1.26,-1.64 -0.03,-0.67 0.18,-0.48 1.09,-0.58 0.42,0.19 0.85,0.1 0.46,-0.11 0.45,-0.43 0.25,-0.39 0.02,-0.64 -0.49,-1.19 -0.48,-0.56 -0.99,-0.6 -1.75,-0.24 -0.58,-0.24 -0.82,-0.71 -0.83,-1.12 -0.68,-1.36 -0.63,-0.56 -1.97,-0.64 -1.04,-0.84 -0.31,0.55 -0.46,1.43 -0.36,0.35 -0.5,0.01 -1.8,-0.55 -0.68,-0.35 -0.46,0.02 -0.54,-0.21 -1.97,-0.04 -1.57,0.37 -1.51,0 -1.34,0.16 -7.41,0.1 -0.57,-0.45 -0.73,-1.4 -0.65,-0.3 -0.88,-1.06 -4.04,-4.03 -0.04,-0.4 0.46,-1.24 -0.11,-1.23 -3.41,-4.45 -0.47,-0.46 -1.11,-0.66 -0.4,-0.06 -1.09,0.3 -0.96,0.77 -0.57,0.24 -2.6,-0.17 -0.7,-0.22 -1.58,-0.86 -2.27,-0.66 -0.67,-0.32 -1.73,-1.5 -4.19,-4.6 -4.81,-5.35 -3.08,-3.9 -0.48,-0.43 -0.03,0.85 -0.31,1.18 0.1,0.55 0.89,0.89 0.04,0.29 -0.17,0.52 -0.34,0.22 -0.42,-0.01 -0.55,-0.31 -0.63,0 -0.51,0.63 0,0.17 0.69,0.57 0.26,0.42 -0.42,2.18 -0.31,0.49 -0.49,0.3 -1.15,-0.37 -2.65,0.5 -1.07,0.06 -1.32,-0.64 -1.21,-0.24 -1.19,-0.57 -1.49,-0.41 -2.9,-0.6 -0.9,0.03 -1.42,0.57 -1.04,0.6 -2.33,1.94 -0.62,0.06 -0.410003,0.35 -0.18,0.69 0.32,0.76 1.860003,1.35 2.37,1.33 0.99,0.38 1.35,0.25 0.45,0.54 2.67,6.2 1.3,2.05 0.57,0.68 0.19,0.94 -0.04,1.21 0.44,0.4 0.53,-0.13 3.15,1.98 0.96,0.79 0.13,0.71 -0.51,1.04 -0.37,0.26 -0.43,0.02 -2.11,-0.5 -1.87,0.38 -0.19,-0.67 0.12,-2.02 -0.11,-1.05 -0.81,-2.86 -0.71,-1.34 -0.89,-0.99 -1.25,-0.84 -4.85,-1.25 -0.8,0.05 -2.180003,1.13 -1.3,0.48 -0.19,-0.1 -0.19,-0.72 -0.92,-0.65 -0.29,-0.37 -0.27,-1.2 -0.85,-0.75 -0.96,-0.18 -1.43,0.31 -0.99,0.68 -0.53,-0.01 -0.27,0.29 -0.4,1.83 -0.29,0.75 -0.32,-0.13 -0.74,-0.86 -0.44,-0.11 -0.67,0.22 -0.22,0.39 -0.28,1.55 0.34,0.78 0.89,0.82 0.44,0.72 0.33,1.08 -0.02,0.54 -0.37,1.05 0.03,1.41 -0.24,1.11 0.12,1.55 -0.2,1.61 -0.18,0.6 -0.34,0.39 -0.47,0.16 -0.85,-0.03 -1.66,-0.69 -0.44,0.1 -0.28,0.52 -0.34,1.2 0.7,1.2 0.44,1.1 -0.19,0.42 -0.87,0.12 -3.06,-0.52 -2.59,0.89 -1.77,0.93 -0.74,0.18 -0.6,-0.02 -1.62,-0.99 -1.87,-0.37 -2.29,-0.18 -5.17,0.28 -1.96,0.73 -2.52,1.24 -2.19,1.6 -1.26,1.09 -1.12,1.61 -0.41,0.87 -0.68,1.59 -1.07,3.33 -0.61,0.85 -1.13,1.1 -0.71,0.43 -1.37,0.51 -2.16,0.64 -0.73,0.44 -0.86,0.79 -0.92,1.92 -0.31,2.04 -0.45,1.83 0.05,2.75 0.3,2.68 -0.14,2.73 0.56,2.37 0.4,0.99 0.38,0.5 -0.02,0.24 0.36,0.16 0.53,1.03 0.24,1.15 0.09,0.8 -0.2,1.22 0,2.34 0.42,3.14 0.3,0.99 0.38,0.72 1.85,2.64 0.91,0.02 1.95,-0.6 0.43,0.4 0.04,0.52 -0.32,0.71 -0.4,0.4 -0.53,0.33 -1.98,0.69 -0.84,0.79 -0.46,0.88 -0.04,1.5 -0.32,0.67 -0.49,0.54 -0.55,0.29 -1.32,0 -1.8,-0.44 -3.96,-0.34 -4.15,-0.59 -6.75,-0.42 -3.77,-0.08 -5.88,-0.68 -3.49,-0.26 -1.88,0.01 -5.1800003,-0.47 -9.41999997,-0.39 -0.08,-232.559998 1.51999997,-0.39 1.43,-0.63 30.1400003,-9.85 0.02,-0.13 1.67,-0.29 0.34,-0.35 1.01,-0.34 13.14,-4.2 43.66,-13.4999998 6.65,-2.22 2.220003,-0.46 17.06,-5.04 z"],[7,"m 532.92007,390.83972 -0.11,0.3 -1.6,-0.31 -0.97,0.21 -3.33,1.15 -0.23,0.29 0,0.19 0,0 -1,0.23 -1.65,-0.32 -3.84,-1.19 -2.56,-1.09 -4.46,-1.27 -0.88,0.05 -0.43,0.48 0.07,1.78 -0.11,0.35 -0.42,0.48 -0.82,0.21 -3.88,0.24 -1.89,-0.15 -0.93,-0.53 -0.33,-0.48 -0.06,-0.58 0.46,-1.7 0.11,-1.26 -0.49,-1.32 -0.63,-0.67 -8.57,-1.53 -1.19,0.06 -0.81,0.28 -0.83,0.95 -1.1,1.78 -0.82,0.96 -3.64,1.56 -0.3,0.01 -0.69,-0.33 -1.64,-1.15 -1.65,-1.44 -1.17,-0.75 -0.63,-0.16 -7.55,1.87 -3.27,1.67 -2.21,1.38 -1.53,0.04 -3.08,-0.78 -0.72,-0.25 -0.22,-0.21 -0.09,-1.49 -2.77,-4.65 -3.3,-3.81 -4.31,-0.88 -0.04,0.33 -0.19,0.27 -1.43,1.07 -1.31,0.55 -1.49,0.18 -17.55,-0.53 -0.69,-0.16 0,0 -2.12,-3.8 -0.81,-1.81 -0.17,-0.81 0.04,-0.63 1.17,-2.34 0.51,-1.46 0.17,-0.97 -1.35,-5.22 -0.94,-1.45 -0.97,-0.81 -1.48,-1.53 -0.33,-0.77 0.08,-0.37 0.5,-0.35 8.65,-2.92 1,0.49 2.85,0.88 0.59,-0.01 0.52,-0.3 0.71,-1.29 1.83,-5.54 0.42,-5.8 -0.05,-0.97 0.16,-0.7 0.35,-0.57 0.52,-0.28 1.01,0.17 5.48,2.07 1,1.55 0.46,1.04 2.09,1.14 5.38,2.3 1.22,0.2 8.91,-1.93 1.63,-0.76 3.49,-3.29 0.43,-0.62 0.14,-1.12 -0.18,-0.45 -0.82,-0.07 -1.43,0.92 -0.8,-0.1 -0.2,-0.98 2.3,-6.07 0.86,-1.34 0.88,-6.12 0.17,-2.27 -0.37,-0.72 -0.54,-0.2 -0.25,-0.35 0.59,-4.91 2.15,-4.68 0.91,-1.08 1.11,-0.19 1.19,0.09 1.03,1.55 1.04,0.79 1.83,0.25 1.38,-0.11 2.35,-1.29 2.11,-1.92 0.58,0.27 0.97,1.12 1.86,2.66 1.26,3.47 0,0 7.79,0.92 4.61,0.1 0.96,2.18 0.01,1.1 -0.83,1.83 -0.14,0.77 0.1,3.93 0.84,4.1 1.86,1.66 1.44,2.81 -0.07,0.81 -0.45,1.34 -0.24,0.16 -1.24,0.29 -0.1,0.35 0.35,3.71 5.83,3.93 2.12,0.8 4.81,0.4 11.87,2.53 0.21,0.24 1.07,5.96 0.08,1.02 -1.3,0.15 -1.54,0.38 -2.16,1.03 -0.69,0.54 -0.76,0.91 -3.22,5.24 -0.1,0.37 0.02,4.16 0.21,0.95 0.65,0.96 1.03,1.05 4.53,3.82 0,0 2.23,4.67 0.83,2.3 0.94,1.95 0.21,0.81 z"],[9,"m 596.13007,337.79972 -1.61,0.97 -1.29,0.33 -2.39,-0.67 -0.98,0.44 -5.44,1.74 0,0 1.01,-6.41 -0.31,-0.68 -7.13,1.64 -2.28,0.79 -4.02,0.82 -4.57,0.17 -6.55,-0.31 -0.32,-0.05 -0.66,-0.97 -0.34,-0.9 -0.15,-0.96 0.2,-1.52 4.95,-11.04 0.77,-2 0.15,-0.77 -0.16,-0.2 -0.33,0.1 -2.11,1.02 -0.16,-0.27 0.48,-4.89 2.1,-0.54 1.86,0.1 0.34,-0.61 0.17,-2.84 0,0 3.65,3.11 1.89,-0.5 1.91,1.57 -0.54,1.14 4.87,1.43 0.81,-1.12 2.4,0.18 4.31,-1.73 -0.84,-2.09 -2.41,-1.29 -1.13,-3.29 -3.28,-4.53 0.87,-7.45 -1,-2.53 0.86,-0.9 -0.88,-1.39 -3.62,-0.23 -0.01,-1.3 4.92,0.31 0.32,0.6 2.36,-1.47 -0.02,0.24 0.31,0.09 0.2,1.2 0.67,0.25 0.8,-0.37 0.94,0.21 0.37,0.38 -0.14,0.33 -1.44,0.55 -0.19,0.35 -0.03,0.56 0.54,1.06 0.4,-0.33 0,0 4.86,5.52 3.47,3.47 4.92,4.44 4.71,3.91 0.62,0.08 3.03,4.23 -0.5,4.7 -0.86,5.32 -1.01,4.96 0.02,1.06 0.14,0.62 0.5,1.05 -0.25,4.73 0,0 -1.11,-0.35 -2.57,-0.02 -3.36,0.35 z"],[8,"m 573.27007,459.46972 -1.03,3.53 -0.14,1.23 -2.3,2.42 -1.64,3.1 0.07,1.57 -0.47,1.11 0.09,0.79 -0.35,0.89 -2.5,1.17 -4.05,0.7 -0.81,1.44 -3.16,6.75 -1.15,1.66 -1.37,0.98 -2.29,2.97 -1.05,2.43 -1.27,2.43 -1.59,1.53 -1.19,3.88 -0.05,2.56 0.26,4.01 -0.56,6.66 -0.71,2.43 -0.68,0.44 -0.59,-1.11 -1.5,-1.2 -0.74,-0.22 -1.38,0.15 -0.42,-0.06 -0.86,-0.76 -1,-0.59 -0.61,0.09 -1.37,0.55 -0.67,0.54 -0.39,0.5 -0.7,0.09 -0.42,-0.65 -0.42,-1.37 -0.74,-0.72 -0.82,-0.4 -0.67,0.14 -0.57,0.38 -1.87,1.72 -1.35,0.46 -1.15,0.68 -1.26,0.11 -1.84,0.47 -0.96,1.03 -1.5,0.63 -0.54,-0.2 -0.86,-0.77 -0.17,-1.53 -0.28,-0.49 -0.77,-0.37 -0.37,-0.87 -0.27,-0.27 -0.97,-0.38 -0.45,-0.34 -0.7,0.15 -0.46,-0.12 -1.52,-0.85 -0.46,-0.71 0.36,-1.53 -0.32,-0.84 -1.73,-0.86 -1.36,-1.41 -0.43,-0.26 -1.93,-0.72 -1.88,0.13 -3.58,1.59 -1.58,-0.19 -0.82,0.07 -2.23,0.76 -1.95,-0.49 -0.95,0.01 -1.1,0.37 -1.6,-0.37 -1.45,0.23 -1.17,-0.12 -1.79,0.07 -1.31,0.54 -0.4,-2.01 0.17,-0.66 0.43,-0.62 0.86,-0.63 1.13,-0.58 3.04,-0.91 0.3,-0.73 0.01,-0.75 -0.43,-1.1 -4.56,-5.54 -0.26,-1.49 0.56,-5.62 -0.29,-1.53 0,-0.6 0.45,-3.11 0.74,-1.79 0.73,-1.12 0.77,-0.76 0.54,-1.27 0.56,-0.73 2.28,-1.33 0.43,-0.4 0.24,-0.83 -0.03,-0.89 -0.54,-1.05 0,0 -0.27,-0.9 1.04,-4.27 0.43,-1.25 11.58,-12.1 3.54,-1.85 1.83,-1.28 2.42,-2.43 0.45,-0.87 0.37,-1.4 0.16,-1.52 0.72,-3.35 8.89,-8.88 1.19,-2.22 0.81,-1.3 0.59,-0.64 0.45,-0.34 1.14,-0.33 1.43,0.07 1,0.32 1.41,1.43 0.54,0.18 1.34,-4.3 -0.13,-4.2 -0.15,-0.52 -0.38,-0.46 -1.02,-2.1 -0.54,-3.14 0.06,-0.4 0.45,-0.84 0.67,-0.57 0.51,-0.25 0.86,-0.26 3.99,-0.23 0.98,-0.58 0.8,-0.82 0,0 0.39,0.53 0.68,0.29 0.91,-0.32 0.62,0.24 1.04,-0.72 2.05,-0.19 1.35,0.82 1.47,0.14 1.05,-1.35 2.05,-0.07 1.04,-0.55 0.45,0.01 1.11,1.16 1.02,0.25 1.84,-0.99 1.25,0.14 1.24,0.82 0.87,1.84 0.31,1.03 2.69,2.1 0.09,0.8 -0.14,1.24 -0.35,0.22 0.3,2.16 -1.26,0.65 -0.59,0.9 -1.03,0.32 -2.5,0.4 -0.35,0.56 2.53,3.68 -0.36,0.67 -1.59,0.19 -1.27,1.22 0.42,1.48 0.87,1.94 -0.01,0.45 -0.47,0.56 -0.33,5.31 2.42,3.21 1,0.81 -0.37,1.12 -0.93,1.45 -0.25,1.01 0.45,0.01 1.48,-0.65 0.46,0.01 1.67,0.94 1.41,2.4 0.21,0.79 0.08,1.36 0.22,0.23 1.34,0.48 1.45,0.71 1,0.69 1.97,2.53 0.02,0.38 0.72,1.32 1.09,1.49 -0.01,0.79 z"],[10,"m 705.74007,216.12972 -0.15,-0.38 -0.65,-0.51 -0.79,-0.38 -3.33,-3 -0.94,-0.54 -1.75,-0.21 -1.22,-0.7 -0.46,-0.02 -0.86,0.21 -1.14,0.5 -1.25,1.16 -0.68,0.03 -0.94,-0.34 -0.42,0.04 -1.77,2.24 -1.02,0.69 -0.96,0.43 -1.18,0.89 -0.7,0.02 -1.06,-1.01 -0.52,0.16 -0.58,0.56 -0.67,0.73 -0.84,1.38 -0.82,0.66 -0.55,0.9 -0.98,0.78 -0.75,1.09 -0.15,1.26 -0.91,1.8 -1.1,2.99 0.05,0.2 -0.22,0.48 -0.74,0.26 -0.42,-0.02 -1.23,-1.13 -0.75,-0.21 -0.15,-0.63 0.11,-1.61 -0.55,-0.91 -2.54,-1.39 -2.69,-2.37 -0.37,-0.16 -0.69,0.14 -0.37,0.46 -0.3,2.12 -0.22,0.37 -0.97,0.87 -0.3,0.69 -1.58,0.96 -0.31,0.5 0.13,1.17 0.34,1.39 -0.08,1.08 -1.04,0.74 -0.96,0.31 -0.49,0.55 -0.54,-0.02 -1.16,0.55 -0.89,1.3 -1.07,0.9 -0.44,0.76 -0.74,2.01 -0.59,1.01 -3.19,1.6 -1.34,0.96 -0.73,2.14 -0.32,0.3 -0.33,0.12 -0.36,-0.12 -0.16,-0.29 0.05,-0.56 -0.38,-0.67 -0.39,-0.07 -0.68,0.2 -0.26,0.31 -1.65,3.99 -2.93,1.2 -1.2,-1.04 -0.74,-0.33 -0.5,0 -1.67,1.05 -2.04,0.33 -0.25,-0.13 -0.84,0.13 -0.31,0.2 -0.2,0.44 -0.53,0.53 -0.68,0.33 -2.74,0.65 -0.52,0.23 -1.22,1.14 -0.29,0.51 -0.95,0.71 -1.3,1.39 -0.4,0.54 -0.5,1.56 -0.23,0.28 -0.74,0.38 -1.22,0.35 -0.38,-0.06 -0.33,0.12 -1.68,1.43 -0.67,1.1 0.02,0.52 0.33,0.54 1.17,0.76 -0.34,1.01 -0.41,0.21 -2.21,-0.35 -0.53,0.23 -0.83,0.04 -1.31,0.35 -0.47,-0.02 -1,-0.58 -0.56,-0.14 -1.1,0.13 -0.36,-0.12 -1.5,0.32 -1.15,0.69 -0.64,1.9 -0.44,0.5 -2.23,1.26 -1.14,2.84 -0.66,0.46 -0.51,-0.06 -0.59,-0.58 -0.29,-0.12 -0.51,0.16 -1.98,3.07 -0.19,2.71 -0.23,0.37 -1.39,1.17 -0.3,1.8 -0.21,0.14 -0.85,-0.15 -0.68,0.46 -0.65,0.86 -1.41,1.37 -1.53,2.02 -0.74,1.15 -0.48,1.1 -1.66,2.09 -0.72,1.67 -0.15,1.51 -0.17,0.35 -1.33,1.21 -1.83,0.72 -1.04,0.86 0,0 4.86,5.52 3.47,3.47 4.92,4.44 4.71,3.91 0.62,0.08 3.03,4.23 -0.5,4.7 -0.86,5.32 -1.01,4.96 0.01,1.06 0.14,0.62 0.5,1.06 -0.25,4.73 0,0 2.55,0.22 0.64,-0.05 1.05,0.37 1.09,-0.09 0.77,-0.25 1.3,0.31 1.96,0.04 1.12,0.62 0.48,-0.4 -0.84,-2.12 -0.41,-0.42 -1.38,-0.27 -0.41,-0.42 0.24,-0.85 -0.35,-0.58 0.18,-0.62 1.75,0.24 0.83,-0.06 1.13,-1.07 0.01,-0.91 0.33,-0.55 -0.02,-1.21 -1.04,-0.83 -0.42,-0.5 0.01,-0.83 -0.29,-0.81 -0.4,-0.35 0.24,-0.85 -0.47,-0.19 -0.61,-2.07 -0.42,-0.5 0.01,-0.83 0.35,-0.41 0.04,-0.76 -0.66,-0.57 -1.34,-1.85 -0.07,-0.33 0.27,-0.64 1.56,-1.05 1.82,-0.24 0.87,0.17 0.3,-0.08 0.26,-0.27 -0.03,-0.18 0.4,-0.75 0.48,-0.23 0.26,-1.27 -0.56,-1.23 -0.34,-1.13 0.21,-3.51 0.06,-0.32 0.33,-0.39 0.2,-0.95 1.84,-2.59 1.64,-0.2 0.66,0.33 2.53,0.7 1.21,0.15 0.75,0.74 0.85,1.71 0.25,1.19 0.55,0.78 1.26,0.9 0.73,0.88 0.69,0.11 0.4,0.21 0.5,1.3 0.3,0.41 0.66,0.15 1.62,-0.11 0.93,-0.59 1.4,-3.02 0.45,-0.4 0.71,-0.21 1.43,0.41 0.3,-0.03 0.94,-1.01 1.11,-0.66 0.43,-0.01 1.59,0.98 0.21,0.01 1.18,-1.12 0.76,-0.49 2.03,-0.29 0.83,-0.36 1.06,-0.9 1.43,-0.56 2.38,-2.32 0.31,-0.44 0.28,-0.87 0.49,-0.59 0.59,-0.11 1.03,0.41 1.14,0.18 1.46,-0.94 0.88,-0.39 0.72,-1.02 1.64,-0.99 1.2,-0.03 0.68,-0.23 0.37,-0.36 0.51,-1.01 0.01,-0.36 -0.29,-0.93 0.15,-0.72 0.68,-0.82 0.03,-0.76 0.3,-0.53 -0.28,-1.28 0.11,-0.46 0.38,-0.28 0.4,-0.94 0.55,-0.6 1.3,-0.52 1.03,0.25 0,0 -0.2,-0.42 0.15,-0.88 -0.03,-1.75 -0.24,-2.33 -0.66,-1.34 -1.91,-2.62 -0.67,-7.3 2.97,-4.11 0.68,-1.93 0,0 -0.49,-1.01 -0.48,-0.56 -0.85,-0.56 -1.21,-1.45 -1.17,-0.12 -0.5,-0.52 -0.63,-1.47 -0.4,-0.27 -1.31,-0.56 -1.07,-0.18 -0.97,0.06 -0.52,0.28 -0.82,0.1 -0.94,-0.24 -1.25,0.09 -0.63,-0.37 -0.16,-0.37 -0.17,-1.24 0.08,-1.97 0.28,-0.74 0.41,-0.58 1.27,-0.54 0.69,-0.12 1.28,0.11 1.66,-1.54 1.3,0.05 0.85,-0.4 1.51,-1.46 0.58,-0.9 0.3,-0.23 2.07,-1.13 0.54,-0.16 1.66,-1.13 0.67,-1.34 0.09,-2.21 0.24,-0.49 0.62,-0.59 1.24,-0.56 2.17,-1.52 0.33,-1.21 1.12,-0.8 0.37,-0.42 0.74,-1.53 1.05,-1.08 1.19,-0.57 0.65,-0.05 0.88,0.32 0.41,-0.01 0.17,-0.19 0.17,-0.82 0.22,-0.2 0.68,0.46 1.04,0.36 0.88,0.01 0.43,-0.15 0.89,-0.9 0.3,-0.51 0.16,-1.82 -0.91,-1.58 0.34,-0.9 0.65,-0.66 0.12,-0.73 0.17,-0.29 0.6,-0.29 0.8,0 1.87,1.04 0.81,0.2 0.77,0 1.05,-0.52 1.29,-1.1 0.68,-0.3 1.76,-1.81 0.81,-0.31 2.68,-2.56 1.08,-0.41 0.82,-0.03 1.27,0.31 0.4,-0.62 0.7,-0.54 0.45,-0.18 0.2,-0.28 0.1,-1.57 0.33,-0.45 z m -86.22,51.43 -0.36,0.46 0.09,0.66 -0.39,-0.05 -0.16,0.11 -0.29,0.68 -0.05,0.48 0.14,0.34 -0.34,0.25 -0.48,0.75 0.57,0.75 0.17,0.55 0,0.89 -0.15,0.55 -0.95,1.14 -0.33,0.23 -0.64,0.09 -0.36,-0.25 -0.43,-0.93 0.16,-0.41 -0.72,-0.23 -1.08,-0.09 -1.08,0.87 -0.02,0.48 -0.57,0.07 -0.69,-0.14 -0.17,-0.25 -0.36,0.23 -0.16,-0.05 -0.33,-0.84 -0.48,-0.25 -0.33,0.18 -0.29,-0.21 -0.93,-0.23 -0.09,-0.34 0.12,-1.46 0.14,-0.87 0.45,-1.25 0.1,-0.84 1.2,-1.32 0.14,0 0.1,0.18 1.03,0.21 0.83,-0.37 0.26,-0.34 0.21,-0.02 1.6,0.84 0.57,-0.11 0.55,0.27 0.36,-0.66 0.71,0.07 0.7,-0.75 0.6,-0.11 0.38,-0.62 0.45,-0.11 0.04,0.71 0.51,0.46 0.05,0.6 z"],[12,"m 282.54007,312.32972 -1.26,-2.86 -0.52,-0.75 -0.69,-0.61 -0.3,-0.81 -0.16,-2.77 -0.46,-0.74 -0.26,-1.03 -1.22,-2.04 -0.09,-1.22 0.16,-1.18 -0.07,-1.98 -0.15,-0.48 -0.25,-2.85 0.23,-1.62 -0.22,-0.4 -0.51,-0.21 -0.18,-0.72 0.02,-0.64 -0.29,-0.81 -0.74,-0.94 -1.47,-0.78 -0.57,-0.11 -0.45,-0.26 -0.3,-0.56 0.19,-0.94 -0.37,-1.05 -0.47,-0.87 -1.22,-0.73 -1.88,-1.98 -1.13,-0.34 -1.49,-1.01 -2.03,-2.41 -0.48,-0.3 -1.27,-0.13 -0.66,-0.23 -0.49,-0.34 -0.41,-0.38 -0.28,-0.95 -0.38,-0.72 -0.85,-0.64 -0.47,-0.01 -1.3,0.57 -1.77,-0.14 -0.74,-0.22 -1.61,-0.9 -1.76,-0.29 -0.52,0.04 -0.47,0.31 -0.82,1.47 0.06,2.65 -0.45,0.8 -0.28,1.57 -0.43,0.91 -0.35,0.39 -0.49,0.33 -1.05,0.16 -0.15,0.14 -1.67,0.19 -0.33,-0.1 -1.32,0.05 -0.2,-0.13 -0.28,0.1 -0.7,-0.16 -3.1,-1.48 -2.13,-2.23 -0.34,-0.15 -2.01,0.18 -1.32,-1.56 -4.91,-0.22 -0.42,0.21 -1.04,-0.07 -2.18,0.32 -2.58,-0.12 -1.68,0.31 -3.93,0.01 -4.76,0.3 -0.88,-0.05 -2.6,0.43 -0.95,-0.06 -0.72,-0.24 -3.24,-1.94 -2.91,-2.6 -6.11,-4.17 -3.37,-1.93 -1.16,-1.04 -0.57,-1.24 -0.02,-0.69 0.16,-0.79 0.04,-2.99 0.28,-1.86 0.38,-0.81 2.14,-2 0.25,-0.61 0,-1.17 -0.27,-0.89 -1.13,-2.02 -1.15,-1.53 -1.85,-2.89 -0.38,-1.5 0.52,-1.24 0.56,-2.25 0.24,-0.14 0.31,0.02 0.9,0.49 1,-0.02 1.98,0.72 1.11,0.53 1.28,1.05 1.19,-0.03 0.78,0.63 0.82,0.27 0.26,-0.4 0.73,0.01 0.26,-0.16 0.03,-0.44 -0.52,-0.7 -1.13,-0.89 -1.16,-1.32 -1.25,-0.57 -1.65,-0.37 -1.39,-0.87 -0.76,-0.85 -0.31,-0.72 0,0 2.67,-5.23 1.9,-0.85 4.26,-1.39 5.28,1.12 0.39,0.48 0.16,0.58 0.04,2.64 0.41,2.45 3.08,5.39 0.38,0.47 0.66,0.65 0.7,0.31 5.17,4.83 3.35,3.9 1.57,1.51 8.23,7.31 5.96,4.54 1.41,0.58 2.16,0.36 0.74,0.29 0.71,0.61 2.01,2.27 0.37,0.87 0.26,1.16 2.25,1.44 1.49,0 0.72,-0.76 0.51,-1.88 1.17,-2.3 0.78,-0.88 1.39,-0.77 0.62,-0.2 3.04,0.01 8.95,2.06 3.52,1.86 3.08,1.91 8,8.81 1.5,2.77 4.56,7.41 0.27,0.22 0.65,0.19 2.55,-1.22 0,0 3.24,3.33 5.91,6.68 0.68,1.15 -0.03,1.54 -0.79,3.8 -4.59,5.13 -6.28,7.61 0,0 z"],[13,"m 618.94007,266.48972 0.05,-0.57 -0.09,-0.14 -0.24,0 -0.3,0.25 -0.13,0.37 -0.75,0.23 -0.71,0.75 -0.7,-0.07 -0.36,0.66 -0.55,-0.27 -0.57,0.11 -1.6,-0.84 -0.2,0.02 -0.26,0.34 -0.82,0.37 -1.03,-0.21 -0.11,-0.18 -0.14,0 -1.2,1.32 -0.1,0.85 -0.45,1.25 -0.14,0.87 -0.12,1.46 0.09,0.34 0.93,0.22 0.29,0.21 0.33,-0.18 0.48,0.25 0.32,0.84 0.16,0.05 0.36,-0.23 0.17,0.25 0.69,0.13 0.57,-0.06 0.01,-0.48 1.08,-0.87 1.09,0.09 0.72,0.23 -0.16,0.41 0.43,0.94 0.37,0.25 0.63,-0.09 1.05,-1.05 0.38,-0.87 -0.07,-1.18 -0.38,-0.73 -0.29,-0.27 0.48,-0.76 0.34,-0.25 -0.13,-0.34 0.05,-0.48 0.29,-0.68 0.15,-0.12 0.4,0.05 -0.09,-0.66 0.28,-0.27 0.12,-0.48 -0.11,-0.32 -0.24,-0.14 z"]] };
 
@@ -1675,7 +2357,7 @@ function admCross(){
     ${!list.length ? `<div class="card empty-state"><h3>${T('Ҳали жавоб йўқ')}</h3></div>` : `<div class="tbl-wrap"><table class="heat"><thead><tr><th>${T('Гуруҳ')}</th><th class="n">n</th>${cl.map(l => `<th class="n">${T(l)}</th>`).join('')}${qc.type === 'scale' ? `<th class="n">${T('Ўртача')}</th>` : ''}</tr></thead><tbody>${table}</tbody></table></div>`}`;
 }
 /* ===== Vaqt bo'yicha o'zgarish ===== */
-function admTrend(){
+function admTrendOld(){
   const f = S.adm, aud = f.trAud, list = completed(aud);
   const Q = SURVEYS[aud].filter(q => q.type !== 'text');
   if (!Q.find(q => q.id === f.trQ)) f.trQ = Q.find(q => q.type === 'scale').id;
@@ -1701,7 +2383,7 @@ function matrixData(){
   return q.options.slice(0, 7).map((o, i) => { const who = ans.filter(r => r.answers.c05.includes(i)); const rated = who.filter(r => answered(r.answers.c04));
     return { label: tt(o), n: who.length, x: ans.length ? who.length / ans.length * 100 : 0, y: rated.length ? 5 - rated.reduce((a, r) => a + r.answers.c04, 0) / rated.length : null }; }).filter(d => d.n && d.y != null);
 }
-function admMatrix(){
+function admMatrixOld(){
   const d = matrixData(), hide = S.adm.hideSmall;
   const W = 760, H = 460, L = 56, R = 20, Tp = 20, B = 50, pw = W - L - R, ph = H - Tp - B;
   const xMax = Math.max(50, ...d.map(p => Math.ceil(p.x / 10) * 10)), yMax = 4;
