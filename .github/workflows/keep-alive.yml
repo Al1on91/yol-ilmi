@@ -1,0 +1,15 @@
+name: Bazani faol saqlash
+
+on:
+  schedule:
+    - cron: '0 5 */2 * *'   # har 2 kunda
+  workflow_dispatch: {}
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          curl -sf -X POST "https://nzxqrbahwneheojmjyzt.supabase.co/rest/v1/rpc/participation" \
+            -H "apikey: sb_publishable_mkmmMpZ80EtJQvigKJJBQA_m91pLjTi" \
+            -H "Content-Type: application/json" -d '{}'
